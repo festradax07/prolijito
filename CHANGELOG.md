@@ -3,6 +3,24 @@
 Formato basado en [Keep a Changelog](https://keepachangelog.com/es-ES/1.1.0/); versiones con
 [SemVer](https://semver.org/lang/es/). Para la GitHub Action, usar el tag: `festradax07/prolijito@v0.3.1`.
 
+## [Sin publicar]
+
+### Agregado
+- `EST-02`, `EST-03` y `EST-04` detectan un índice **vacío o sin actualizar** (está el título, pero
+  ninguna entrada con número de página). Antes pasaba como presente.
+- PDF de prueba `indice-largo.pdf`: índices y tablas de varias páginas, sin errores.
+
+### Corregido
+- Un índice que sigue en otra página se lee completo: sus entradas ya no se toman como epígrafes
+  (daba `FIG-02`, `FIG-03`, `FIG-04` y `FIG-05` falsos).
+- Las entradas de índice de dos o más renglones se leen como una sola (`TIT-01` y `FIG-05` falsos).
+- Tablas con celdas largas, o partidas entre páginas a mitad de una celda: se reconocen como una sola
+  (`FIG-03` y `FIG-07` falsos). Una lista con viñetas justificada ya no parece una tabla.
+- Una mención que cae al principio del renglón («Tabla 5 y Figura 2)…») no es un epígrafe, y cuenta
+  como referencia.
+- `TIP-03`: los renglones cortos ya no hacen que una página mida interlineado doble.
+- `TIT-03` no se repite por cada título cuando falta el índice o está vacío: lo informa `EST-02`.
+
 ## [0.3.1] — 2026-10-11
 
 ### Cambiado

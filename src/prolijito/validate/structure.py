@@ -63,9 +63,19 @@ def _section(
     has_content: bool = True,
 ) -> Iterator[Violation]:
     """`what`: artículo y nombre, para «Falta la bibliografía» y «No hay anexo (es opcional)»."""
-    if section.present:
-        return
     article, name = what
+    if section.present:
+        if section.empty and requirement is not Requirement.NOT_REQUIRED:
+            required = requirement.is_required(has_content=has_content)
+            yield Violation(
+                rule_id,
+                Severity.ERROR if required else Severity.REVIEW,
+                f"El {name} está vacío o sin actualizar.",
+                page=section.pages[0] if section.pages else None,
+                expected="entradas con su número de página",
+                measured="ninguna entrada reconocida",
+            )
+        return
     if requirement.is_required(has_content=has_content):
         yield Violation(rule_id, Severity.ERROR, f"Falta {article} {name}.")
     elif requirement is Requirement.OPTIONAL:

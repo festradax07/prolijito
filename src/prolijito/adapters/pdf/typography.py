@@ -89,11 +89,14 @@ def measure_line_spacing(pages: Sequence[Page], body: FontUsage) -> LineSpacing 
     gaps: list[float] = []
     per_page: dict[int, float] = {}
     for page in pages:
-        lines = [line for line in body_lines(page, body) if len(line.text) > MIN_SPACING_LINE_CHARS]
+        lines = body_lines(page, body)
         page_gaps = [
             b.top - a.top
             for a, b in pairwise(lines)
-            if MIN_GAP_PT <= b.top - a.top <= MAX_GAP_PT and abs(a.left - b.left) <= SAME_COLUMN_PT
+            # Renglones realmente consecutivos: descartar antes los cortos mediría saltos de dos.
+            if min(len(a.text), len(b.text)) > MIN_SPACING_LINE_CHARS
+            and MIN_GAP_PT <= b.top - a.top <= MAX_GAP_PT
+            and abs(a.left - b.left) <= SAME_COLUMN_PT
         ]
         gaps += page_gaps
         if len(page_gaps) >= MIN_GAPS_PER_PAGE:

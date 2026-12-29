@@ -1,0 +1,625 @@
+Informe con índice largo
+
+
+
+
+       Grupo de ejemplo
+
+
+       1 de enero de 2026
+
+
+
+
+               1
+Índice
+1. Mediciones . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+Bibliografía . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17
+
+Índice de tablas
+Tabla 1 Lecturas de la semana 1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+Tabla 2 Lecturas de la semana 2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4
+Tabla 3 Lecturas de la semana 3 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+Tabla 4 Lecturas de la semana 4 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+Tabla 5 Lecturas de la semana 5 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5
+Tabla 6 Lecturas de la semana 6 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+Tabla 7 Lecturas de la semana 7 en la estación de referencia y en la estación de bajo
+                   costo . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6
+Tabla 8 Lecturas de la semana 8 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+Tabla 9 Lecturas de la semana 9 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7
+Tabla 10 Lecturas de la semana 10 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+Tabla 11 Lecturas de la semana 11 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+Tabla 12 Lecturas de la semana 12 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8
+Tabla 13 Lecturas de la semana 13 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+Tabla 14 Lecturas de la semana 14 en la estación de referencia y en la estación de bajo
+                   costo . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9
+Tabla 15 Lecturas de la semana 15 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+Tabla 16 Lecturas de la semana 16 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10
+Tabla 17 Lecturas de la semana 17 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+Tabla 18 Lecturas de la semana 18 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11
+Tabla 19 Lecturas de la semana 19 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
+Tabla 20 Lecturas de la semana 20 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
+Tabla 21 Lecturas de la semana 21 en la estación de referencia y en la estación de bajo
+                   costo . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12
+Tabla 22 Lecturas de la semana 22 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
+Tabla 23 Lecturas de la semana 23 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13
+Tabla 24 Lecturas de la semana 24 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
+Tabla 25 Lecturas de la semana 25 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14
+Tabla 26 Lecturas de la semana 26 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+Tabla 27 Lecturas de la semana 27 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15
+Tabla 28 Lecturas de la semana 28 en la estación de referencia y en la estación de bajo
+                   costo . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16
+
+                                                                                              2
+Tabla 29 Lecturas de la semana 29 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16
+Tabla 30 Lecturas de la semana 30 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16
+
+
+
+
+                                                                             3
+1. Mediciones
+La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas
+en un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo
+y el consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel
+solar durante varias semanas sin mantenimiento. La Tabla 1 resume las lecturas de esa semana.
+
+                    Sensor           Lecturas             Observaciones
+                   Sensor 1             10                Sin novedades
+                   Sensor 2             11          Lectura validada contra la
+                                                    estación de referencia del
+                                                    mismo predio, con las dife
+                                                    rencias registradas para ca
+                                                    librar los sensores antes de
+                                                    cada campaña de medición.
+                   Sensor 3             12                Sin novedades
+                   Sensor 4             13                Sin novedades
+                               Tabla 1: Lecturas de la semana 1
+
+La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas
+en un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo
+y el consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel
+solar durante varias semanas sin mantenimiento. La Tabla 2 resume las lecturas de esa semana.
+
+                    Sensor           Lecturas             Observaciones
+                   Sensor 1             20                Sin novedades
+                   Sensor 2             21          Lectura validada contra la
+                                                    estación de referencia del
+                                                    mismo predio, con las dife
+                                                    rencias registradas para ca
+                                                    librar los sensores antes de
+                                                    cada campaña de medición.
+                   Sensor 3             22                Sin novedades
+                   Sensor 4             23                Sin novedades
+                               Tabla 2: Lecturas de la semana 2
+
+La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas
+en un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo
+y el consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel
+solar durante varias semanas sin mantenimiento. La Tabla 3 resume las lecturas de esa semana.
+
+                                                4
+                    Sensor           Lecturas             Observaciones
+                   Sensor 1             30                Sin novedades
+                   Sensor 2             31          Lectura validada contra la
+                                                    estación de referencia del
+                                                    mismo predio, con las dife
+                                                    rencias registradas para ca
+                                                    librar los sensores antes de
+                                                    cada campaña de medición.
+                   Sensor 3             32                Sin novedades
+                   Sensor 4             33                Sin novedades
+                               Tabla 3: Lecturas de la semana 3
+
+La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas
+en un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo
+y el consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel
+solar durante varias semanas sin mantenimiento. La Tabla 4 resume las lecturas de esa semana.
+
+                    Sensor           Lecturas             Observaciones
+                   Sensor 1             40                Sin novedades
+                   Sensor 2             41          Lectura validada contra la
+                                                    estación de referencia del
+                                                    mismo predio, con las dife
+                                                    rencias registradas para ca
+                                                    librar los sensores antes de
+                                                    cada campaña de medición.
+                   Sensor 3             42                Sin novedades
+                   Sensor 4             43                Sin novedades
+                               Tabla 4: Lecturas de la semana 4
+
+La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas
+en un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo
+y el consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel
+solar durante varias semanas sin mantenimiento. La Tabla 5 resume las lecturas de esa semana.
+
+                    Sensor           Lecturas             Observaciones
+                   Sensor 1             50                Sin novedades
+                   Sensor 2             51          Lectura validada contra la
+                                                    estación de referencia del
+
+
+
+                                                5
+                                                    mismo predio, con las dife
+                                                    rencias registradas para ca
+                                                    librar los sensores antes de
+                                                    cada campaña de medición.
+                   Sensor 3             52                Sin novedades
+                   Sensor 4             53                Sin novedades
+                               Tabla 5: Lecturas de la semana 5
+
+La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas
+en un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo
+y el consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel
+solar durante varias semanas sin mantenimiento. La Tabla 6 resume las lecturas de esa semana.
+
+                    Sensor           Lecturas             Observaciones
+                   Sensor 1             60                Sin novedades
+                   Sensor 2             61          Lectura validada contra la
+                                                    estación de referencia del
+                                                    mismo predio, con las dife
+                                                    rencias registradas para ca
+                                                    librar los sensores antes de
+                                                    cada campaña de medición.
+                   Sensor 3             62                Sin novedades
+                   Sensor 4             63                Sin novedades
+                               Tabla 6: Lecturas de la semana 6
+
+La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas
+en un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo
+y el consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel
+solar durante varias semanas sin mantenimiento. La Tabla 7 resume las lecturas de esa semana.
+
+                    Sensor           Lecturas             Observaciones
+                   Sensor 1             70                Sin novedades
+                   Sensor 2             71          Lectura validada contra la
+                                                    estación de referencia del
+                                                    mismo predio, con las dife
+                                                    rencias registradas para ca
+                                                    librar los sensores antes de
+                                                    cada campaña de medición.
+
+
+
+                                                6
+                   Sensor 3             72                Sin novedades
+                   Sensor 4             73                Sin novedades
+ Tabla 7: Lecturas de la semana 7 en la estación de referencia y en la estación de bajo costo
+
+La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas
+en un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo
+y el consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel
+solar durante varias semanas sin mantenimiento. La Tabla 8 resume las lecturas de esa semana.
+
+                    Sensor           Lecturas             Observaciones
+                   Sensor 1             80                Sin novedades
+                   Sensor 2             81          Lectura validada contra la
+                                                    estación de referencia del
+                                                    mismo predio, con las dife
+                                                    rencias registradas para ca
+                                                    librar los sensores antes de
+                                                    cada campaña de medición.
+                   Sensor 3             82                Sin novedades
+                   Sensor 4             83                Sin novedades
+                               Tabla 8: Lecturas de la semana 8
+
+La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas
+en un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo
+y el consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel
+solar durante varias semanas sin mantenimiento. La Tabla 9 resume las lecturas de esa semana.
+
+                    Sensor           Lecturas             Observaciones
+                   Sensor 1             90                Sin novedades
+                   Sensor 2             91          Lectura validada contra la
+                                                    estación de referencia del
+                                                    mismo predio, con las dife
+                                                    rencias registradas para ca
+                                                    librar los sensores antes de
+                                                    cada campaña de medición.
+                   Sensor 3             92                Sin novedades
+                   Sensor 4             93                Sin novedades
+                               Tabla 9: Lecturas de la semana 9
+
+
+
+
+                                                7
+La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en
+un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el
+consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar
+durante varias semanas sin mantenimiento. La Tabla 10 resume las lecturas de esa semana.
+
+                    Sensor           Lecturas             Observaciones
+                   Sensor 1            100                Sin novedades
+                   Sensor 2            101          Lectura validada contra la
+                                                    estación de referencia del
+                                                    mismo predio, con las dife
+                                                    rencias registradas para ca
+                                                    librar los sensores antes de
+                                                    cada campaña de medición.
+                   Sensor 3             102               Sin novedades
+                   Sensor 4             103               Sin novedades
+                              Tabla 10: Lecturas de la semana 10
+
+La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en
+un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el
+consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar
+durante varias semanas sin mantenimiento. La Tabla 11 resume las lecturas de esa semana.
+
+                    Sensor           Lecturas             Observaciones
+                   Sensor 1            110                Sin novedades
+                   Sensor 2            111          Lectura validada contra la
+                                                    estación de referencia del
+                                                    mismo predio, con las dife
+                                                    rencias registradas para ca
+                                                    librar los sensores antes de
+                                                    cada campaña de medición.
+                   Sensor 3             112               Sin novedades
+                   Sensor 4             113               Sin novedades
+                              Tabla 11: Lecturas de la semana 11
+
+La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en
+un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el
+consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar
+durante varias semanas sin mantenimiento. La Tabla 12 resume las lecturas de esa semana.
+
+
+
+                                                8
+                    Sensor           Lecturas             Observaciones
+                   Sensor 1            120                Sin novedades
+                   Sensor 2            121          Lectura validada contra la
+                                                    estación de referencia del
+                                                    mismo predio, con las dife
+                                                    rencias registradas para ca
+                                                    librar los sensores antes de
+                                                    cada campaña de medición.
+                   Sensor 3             122               Sin novedades
+                   Sensor 4             123               Sin novedades
+                              Tabla 12: Lecturas de la semana 12
+
+La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en
+un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el
+consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar
+durante varias semanas sin mantenimiento. La Tabla 13 resume las lecturas de esa semana.
+
+                    Sensor           Lecturas             Observaciones
+                   Sensor 1            130                Sin novedades
+                   Sensor 2            131          Lectura validada contra la
+                                                    estación de referencia del
+                                                    mismo predio, con las dife
+                                                    rencias registradas para ca
+                                                    librar los sensores antes de
+                                                    cada campaña de medición.
+                   Sensor 3             132               Sin novedades
+                   Sensor 4             133               Sin novedades
+                              Tabla 13: Lecturas de la semana 13
+
+La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en
+un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el
+consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar
+durante varias semanas sin mantenimiento. La Tabla 14 resume las lecturas de esa semana.
+
+                    Sensor           Lecturas             Observaciones
+                   Sensor 1            140                Sin novedades
+                   Sensor 2            141          Lectura validada contra la
+                                                    estación de referencia del
+
+
+
+                                                9
+                                                     mismo predio, con las dife
+                                                     rencias registradas para ca
+                                                     librar los sensores antes de
+                                                     cada campaña de medición.
+                   Sensor 3             142                Sin novedades
+                   Sensor 4             143                Sin novedades
+Tabla 14: Lecturas de la semana 14 en la estación de referencia y en la estación de bajo costo
+
+La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en
+un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el
+consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar
+durante varias semanas sin mantenimiento. La Tabla 15 resume las lecturas de esa semana.
+
+                    Sensor           Lecturas              Observaciones
+                   Sensor 1            150                 Sin novedades
+                   Sensor 2            151           Lectura validada contra la
+                                                     estación de referencia del
+                                                     mismo predio, con las dife
+                                                     rencias registradas para ca
+                                                     librar los sensores antes de
+                                                     cada campaña de medición.
+                   Sensor 3             152                Sin novedades
+                   Sensor 4             153                Sin novedades
+                              Tabla 15: Lecturas de la semana 15
+
+La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en
+un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el
+consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar
+durante varias semanas sin mantenimiento. La Tabla 16 resume las lecturas de esa semana.
+
+                    Sensor           Lecturas              Observaciones
+                   Sensor 1            160                 Sin novedades
+                   Sensor 2            161           Lectura validada contra la
+                                                     estación de referencia del
+                                                     mismo predio, con las dife
+                                                     rencias registradas para ca
+                                                     librar los sensores antes de
+                                                     cada campaña de medición.
+
+
+
+                                                10
+                   Sensor 3             162                Sin novedades
+                   Sensor 4             163                Sin novedades
+                              Tabla 16: Lecturas de la semana 16
+
+La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en
+un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el
+consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar
+durante varias semanas sin mantenimiento. La Tabla 17 resume las lecturas de esa semana.
+
+                    Sensor           Lecturas              Observaciones
+                   Sensor 1            170                 Sin novedades
+                   Sensor 2            171           Lectura validada contra la
+                                                     estación de referencia del
+                                                     mismo predio, con las dife
+                                                     rencias registradas para ca
+                                                     librar los sensores antes de
+                                                     cada campaña de medición.
+                   Sensor 3             172                Sin novedades
+                   Sensor 4             173                Sin novedades
+                              Tabla 17: Lecturas de la semana 17
+
+La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en
+un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el
+consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar
+durante varias semanas sin mantenimiento. La Tabla 18 resume las lecturas de esa semana.
+
+                    Sensor           Lecturas              Observaciones
+                   Sensor 1            180                 Sin novedades
+                   Sensor 2            181           Lectura validada contra la
+                                                     estación de referencia del
+                                                     mismo predio, con las dife
+                                                     rencias registradas para ca
+                                                     librar los sensores antes de
+                                                     cada campaña de medición.
+                   Sensor 3             182                Sin novedades
+                   Sensor 4             183                Sin novedades
+                              Tabla 18: Lecturas de la semana 18
+
+
+
+
+                                                11
+La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en
+un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el
+consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar
+durante varias semanas sin mantenimiento. La Tabla 19 resume las lecturas de esa semana.
+
+                    Sensor           Lecturas              Observaciones
+                   Sensor 1            190                 Sin novedades
+                   Sensor 2            191           Lectura validada contra la
+                                                     estación de referencia del
+                                                     mismo predio, con las dife
+                                                     rencias registradas para ca
+                                                     librar los sensores antes de
+                                                     cada campaña de medición.
+                   Sensor 3             192                Sin novedades
+                   Sensor 4             193                Sin novedades
+                              Tabla 19: Lecturas de la semana 19
+
+La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en
+un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el
+consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar
+durante varias semanas sin mantenimiento. La Tabla 20 resume las lecturas de esa semana.
+
+                    Sensor           Lecturas              Observaciones
+                   Sensor 1            200                 Sin novedades
+                   Sensor 2            201           Lectura validada contra la
+                                                     estación de referencia del
+                                                     mismo predio, con las dife
+                                                     rencias registradas para ca
+                                                     librar los sensores antes de
+                                                     cada campaña de medición.
+                   Sensor 3             202                Sin novedades
+                   Sensor 4             203                Sin novedades
+                              Tabla 20: Lecturas de la semana 20
+
+La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en
+un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el
+consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar
+durante varias semanas sin mantenimiento. La Tabla 21 resume las lecturas de esa semana.
+
+
+
+                                                12
+                    Sensor           Lecturas              Observaciones
+                   Sensor 1            210                 Sin novedades
+                   Sensor 2            211           Lectura validada contra la
+                                                     estación de referencia del
+                                                     mismo predio, con las dife
+                                                     rencias registradas para ca
+                                                     librar los sensores antes de
+                                                     cada campaña de medición.
+                   Sensor 3             212                Sin novedades
+                   Sensor 4             213                Sin novedades
+Tabla 21: Lecturas de la semana 21 en la estación de referencia y en la estación de bajo costo
+
+La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en
+un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el
+consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar
+durante varias semanas sin mantenimiento. La Tabla 22 resume las lecturas de esa semana.
+
+                    Sensor           Lecturas              Observaciones
+                   Sensor 1            220                 Sin novedades
+                   Sensor 2            221           Lectura validada contra la
+                                                     estación de referencia del
+                                                     mismo predio, con las dife
+                                                     rencias registradas para ca
+                                                     librar los sensores antes de
+                                                     cada campaña de medición.
+                   Sensor 3             222                Sin novedades
+                   Sensor 4             223                Sin novedades
+                              Tabla 22: Lecturas de la semana 22
+
+La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en
+un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el
+consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar
+durante varias semanas sin mantenimiento. La Tabla 23 resume las lecturas de esa semana.
+
+                    Sensor           Lecturas              Observaciones
+                   Sensor 1            230                 Sin novedades
+                   Sensor 2            231           Lectura validada contra la
+                                                     estación de referencia del
+
+
+
+                                                13
+                                                     mismo predio, con las dife
+                                                     rencias registradas para ca
+                                                     librar los sensores antes de
+                                                     cada campaña de medición.
+                   Sensor 3             232                Sin novedades
+                   Sensor 4             233                Sin novedades
+                              Tabla 23: Lecturas de la semana 23
+
+La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en
+un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el
+consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar
+durante varias semanas sin mantenimiento. La Tabla 24 resume las lecturas de esa semana.
+
+                    Sensor           Lecturas              Observaciones
+                   Sensor 1            240                 Sin novedades
+                   Sensor 2            241           Lectura validada contra la
+                                                     estación de referencia del
+                                                     mismo predio, con las dife
+                                                     rencias registradas para ca
+                                                     librar los sensores antes de
+                                                     cada campaña de medición.
+                   Sensor 3             242                Sin novedades
+                   Sensor 4             243                Sin novedades
+                              Tabla 24: Lecturas de la semana 24
+
+La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en
+un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el
+consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar
+durante varias semanas sin mantenimiento. La Tabla 25 resume las lecturas de esa semana.
+
+                    Sensor           Lecturas              Observaciones
+                   Sensor 1            250                 Sin novedades
+                   Sensor 2            251           Lectura validada contra la
+                                                     estación de referencia del
+                                                     mismo predio, con las dife
+                                                     rencias registradas para ca
+                                                     librar los sensores antes de
+                                                     cada campaña de medición.
+
+
+
+                                                14
+                   Sensor 3             252                Sin novedades
+                   Sensor 4             253                Sin novedades
+                              Tabla 25: Lecturas de la semana 25
+
+La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en
+un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el
+consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar
+durante varias semanas sin mantenimiento. La Tabla 26 resume las lecturas de esa semana.
+
+                    Sensor           Lecturas              Observaciones
+                   Sensor 1            260                 Sin novedades
+                   Sensor 2            261           Lectura validada contra la
+                                                     estación de referencia del
+                                                     mismo predio, con las dife
+                                                     rencias registradas para ca
+                                                     librar los sensores antes de
+                                                     cada campaña de medición.
+                   Sensor 3             262                Sin novedades
+                   Sensor 4             263                Sin novedades
+                              Tabla 26: Lecturas de la semana 26
+
+La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en
+un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el
+consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar
+durante varias semanas sin mantenimiento. La Tabla 27 resume las lecturas de esa semana.
+
+                    Sensor           Lecturas              Observaciones
+                   Sensor 1            270                 Sin novedades
+                   Sensor 2            271           Lectura validada contra la
+                                                     estación de referencia del
+                                                     mismo predio, con las dife
+                                                     rencias registradas para ca
+                                                     librar los sensores antes de
+                                                     cada campaña de medición.
+                   Sensor 3             272                Sin novedades
+                   Sensor 4             273                Sin novedades
+                              Tabla 27: Lecturas de la semana 27
+
+
+
+
+                                                15
+La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en
+un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el
+consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar
+durante varias semanas sin mantenimiento. La Tabla 28 resume las lecturas de esa semana.
+
+                    Sensor           Lecturas              Observaciones
+                   Sensor 1            280                 Sin novedades
+                   Sensor 2            281           Lectura validada contra la
+                                                     estación de referencia del
+                                                     mismo predio, con las dife
+                                                     rencias registradas para ca
+                                                     librar los sensores antes de
+                                                     cada campaña de medición.
+                   Sensor 3             282                Sin novedades
+                   Sensor 4             283                Sin novedades
+Tabla 28: Lecturas de la semana 28 en la estación de referencia y en la estación de bajo costo
+
+La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en
+un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el
+consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar
+durante varias semanas sin mantenimiento. La Tabla 29 resume las lecturas de esa semana.
+
+                    Sensor           Lecturas              Observaciones
+                   Sensor 1            290                 Sin novedades
+                   Sensor 2            291           Lectura validada contra la
+                                                     estación de referencia del
+                                                     mismo predio, con las dife
+                                                     rencias registradas para ca
+                                                     librar los sensores antes de
+                                                     cada campaña de medición.
+                   Sensor 3             292                Sin novedades
+                   Sensor 4             293                Sin novedades
+                              Tabla 29: Lecturas de la semana 29
+
+La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en
+un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el
+consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar
+durante varias semanas sin mantenimiento. La Tabla 30 resume las lecturas de esa semana.
+
+
+
+                                                16
+                    Sensor           Lecturas              Observaciones
+                   Sensor 1            300                 Sin novedades
+                   Sensor 2            301           Lectura validada contra la
+                                                     estación de referencia del
+                                                     mismo predio, con las dife
+                                                     rencias registradas para ca
+                                                     librar los sensores antes de
+                                                     cada campaña de medición.
+                   Sensor 3             302                Sin novedades
+                   Sensor 4             303                Sin novedades
+                              Tabla 30: Lecturas de la semana 30
+
+Bibliografía
+Autor de ejemplo. Título de una obra ficticia. Editorial de prueba, 2025.
+
+
+
+
+                                                17
+

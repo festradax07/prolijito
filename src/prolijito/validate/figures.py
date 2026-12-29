@@ -24,14 +24,15 @@ def check_figures(m: Measurements, p: Profile) -> Iterator[Violation]:
     if not c.tables_consecutive:
         yield Violation("FIG-02", Severity.ERROR, "La numeración de tablas no es 1, 2, 3…")
     indexes = {
-        CaptionKind.FIGURE: m.structure.figure_index.present,
-        CaptionKind.TABLE: m.structure.table_index.present,
+        CaptionKind.FIGURE: m.structure.figure_index,
+        CaptionKind.TABLE: m.structure.table_index,
     }
     for caption in c.items:
         yield from _position(caption, p.layout.caption_position(caption.kind))
         yield from _referenced(caption)
-        # Sin el índice, ya lo marca EST-03/EST-04: no se repite por cada epígrafe.
-        if indexes[caption.kind]:
+        # Sin el índice, o vacío, ya lo marca EST-03/EST-04: no se repite por cada epígrafe.
+        index = indexes[caption.kind]
+        if index.present and not index.empty:
             yield from _in_index(caption)
     for image in c.uncaptioned_images:
         yield Violation(

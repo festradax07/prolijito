@@ -66,6 +66,19 @@ def test_report_with_errors_shows_each_planted_error() -> None:
     assert {f.word for f in m.language} == {"nuestro", "decidimos"}
 
 
+def test_long_indexes_and_split_tables_are_not_errors() -> None:
+    m = stored_measurements("indice-largo")
+
+    assert m.structure.table_index.pages == (2,)  # sigue en la 3, sin repetir el título
+    assert not m.structure.table_index.empty
+    assert m.structure.toc_check.entries_without_heading == ()
+    tables = m.captions.items
+    assert [t.number for t in tables] == list(range(1, 31))
+    assert min(t.page for t in tables) == 4
+    assert all(t.in_index and t.below and t.text_references for t in tables)
+    assert m.captions.uncaptioned_tables == ()
+
+
 @pytest.mark.system
 @pytest.mark.skipif(shutil.which("pdftohtml") is None, reason="poppler no instalado")
 @pytest.mark.parametrize("name", NAMES)
