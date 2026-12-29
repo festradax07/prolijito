@@ -9,20 +9,23 @@ from __future__ import annotations
 import re
 from collections import Counter
 from collections.abc import Sequence
-from dataclasses import dataclass
+from dataclasses import dataclass, replace
 from itertools import pairwise
 
 from prolijito.adapters.pdf.poppler import Line, Page
 from prolijito.adapters.pdf.text import (
     CAPTION,
     INVISIBLE,
+    LEADERS,
     NUMBERED,
     TOC_LINE,
+    caption_kind,
     normalize,
     squash,
     strip_accents,
 )
 from prolijito.domain import (
+    CaptionKind,
     FontUsage,
     Heading,
     PageMismatch,
@@ -40,6 +43,8 @@ COLUMN_GAP_PT = 25  # fragmentos de una misma línea separados por más de 25 pt
 BIG_HEADING_PT = 1.5  # un título es al menos 1,5 pt más grande que el cuerpo...
 BOLD_HEADING_SLACK_PT = 0.6  # ...o va en negrita con un tamaño parecido al del cuerpo
 REPEATED_PAGES = 3  # texto repetido en 3 o más páginas: encabezado o pie, no un título
+INDEX_LINES_SHARE = 0.5  # una página con al menos la mitad de entradas de índice es índice
+MAX_WRAPPED_ENTRY_LINES = 3  # renglones que puede ocupar una entrada larga del índice
 MIN_FUZZY_KEY_CHARS = 12
 MIN_ENTRY_TITLE_CHARS = 2  # títulos largos: se aceptan coincidencias parciales con el índice
 
@@ -83,15 +88,17 @@ def scan_structure(pages: Sequence[Page], texts: Sequence[str], body: FontUsage)
         _find(headings, p) for p in (_TOC, _FIGURE_INDEX, _TABLE_INDEX)
     )
     bibliography, appendix = _find(headings, _BIBLIOGRAPHY), _find(headings, _APPENDIX)
-    index_pages = frozenset(toc.pages + figure_index.pages + table_index.pages)
+    titled = toc.pages + figure_index.pages + table_index.pages
+    index_pages = _with_continuations(titled, texts)
     entries = _index_entries(sorted(index_pages), texts)
+    kinds = {caption_kind(e.title) for e in entries}
     front = _front_pages(pages, toc)
     body_headings = [h for h in headings if h.page not in index_pages | front]
     structure = Structure(
         cover_page=next((p.number for p in pages if p.number in front and _is_cover(p)), None),
-        toc=toc,
-        figure_index=figure_index,
-        table_index=table_index,
+        toc=_checked(toc, None in kinds),
+        figure_index=_checked(figure_index, CaptionKind.FIGURE in kinds),
+        table_index=_checked(table_index, CaptionKind.TABLE in kinds),
         bibliography=_or_numbered(bibliography, body_headings, _BIBLIOGRAPHY),
         appendix=_or_numbered(appendix, body_headings, _APPENDIX),
         toc_check=_check_toc(entries, body_headings, body),
@@ -181,19 +188,64 @@ def _is_cover(page: Page) -> bool:
 # ---------- índice ----------
 
 
+def _checked(index: Section, has_entries: bool) -> Section:
+    return replace(index, empty=index.present and not has_entries)
+
+
+def _content_lines(text: str) -> list[str]:
+    return [line for raw in text.splitlines() if (line := INVISIBLE.sub(" ", raw).strip())]
+
+
+def _with_continuations(titled: Sequence[int], texts: Sequence[str]) -> frozenset[int]:
+    """Un índice largo sigue en las páginas siguientes, que no repiten su título."""
+    lines = [_content_lines(text) for text in texts]
+    # Encabezados y pies: el mismo texto, salvo el número de página, en varias páginas.
+    counts = Counter(key for page in lines for key in {_without_digits(line) for line in page})
+    pages = set(titled)
+    for page in sorted(pages):
+        following = page + 1
+        while following <= len(texts) and following not in pages:
+            content = [
+                line
+                for line in lines[following - 1]
+                if LEADERS.search(line) or counts[_without_digits(line)] < REPEATED_PAGES
+            ]
+            entries = sum(1 for line in content if LEADERS.search(line))
+            if not entries or entries < INDEX_LINES_SHARE * len(content):
+                break
+            pages.add(following)
+            following += 1
+    return frozenset(pages)
+
+
+def _without_digits(line: str) -> str:
+    return re.sub(r"\d+", "#", squash(line))
+
+
 def _index_entries(index_pages: Sequence[int], texts: Sequence[str]) -> tuple[IndexEntry, ...]:
     """Líneas con un número de página al final, en las páginas de índice."""
     entries = []
     for page in index_pages:
-        for raw in texts[page - 1].splitlines():
-            match = TOC_LINE.match(INVISIBLE.sub(" ", raw).strip())
-            if (
-                match
-                and len(match.group("t")) > MIN_ENTRY_TITLE_CHARS
-                and not match.group("t").strip().isdigit()
-            ):
-                entries.append(IndexEntry(page, squash(match.group("t")), int(match.group("p"))))
+        wrapped: list[str] = []  # renglones de una entrada que todavía no llegó a su número
+        for line in _content_lines(texts[page - 1]):
+            match = TOC_LINE.match(line)
+            title = squash(match.group("t")) if match else squash(line)
+            if _starts_entry(title):
+                wrapped = [title]
+            elif wrapped:
+                wrapped.append(title)
+            if match:
+                joined = len(wrapped) <= MAX_WRAPPED_ENTRY_LINES
+                full = " ".join(wrapped) if wrapped and joined else title
+                if len(full) > MIN_ENTRY_TITLE_CHARS and not full.isdigit():
+                    entries.append(IndexEntry(page, full, int(match.group("p"))))
+                wrapped = []
     return tuple(entries)
+
+
+def _starts_entry(title: str) -> bool:
+    """«4.2 Pruebas» o «Figura 3. Panel»: empieza una entrada, no es la continuación de otra."""
+    return bool(NUMBERED.match(title) or CAPTION.match(title))
 
 
 def toc_key(text: str) -> str:

@@ -12,7 +12,7 @@ from prolijito.domain import Measurements
 
 PDFS = Path(__file__).parent / "fixtures" / "pdf"
 STORED = PDFS / "poppler"
-NAMES = ("cumple", "interlineado-simple", "con-errores")
+NAMES = ("cumple", "interlineado-simple", "con-errores", "indice-largo")
 
 
 def stored_document(name: str) -> Document:

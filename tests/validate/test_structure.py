@@ -6,9 +6,12 @@ from prolijito.domain import (
     Caption,
     CaptionKind,
     Captions,
+    Heading,
     Requirement,
+    Section,
     Severity,
     StructureRequirements,
+    TocCheck,
 )
 from prolijito.validate import evaluate
 from tests.builders import ABSENT, a_document, a_profile, a_structure
@@ -95,3 +98,43 @@ def test_not_required_section_is_silent() -> None:
     doc = a_document(structure=a_structure(cover_page=None, toc=ABSENT, appendix=ABSENT))
 
     assert evaluate(doc, profile) == ()
+
+
+EMPTY = Section(present=True, pages=(2,), empty=True)
+
+
+@pytest.mark.parametrize(
+    ("rule_id", "field", "captions"),
+    [
+        ("EST-02", "toc", Captions()),
+        ("EST-03", "figure_index", Captions(items=(replace(FIGURE, in_index=False),))),
+        ("EST-04", "table_index", Captions(items=(replace(TABLE, in_index=False),))),
+    ],
+)
+def test_empty_index_is_a_single_error(rule_id: str, field: str, captions: Captions) -> None:
+    doc = a_document(structure=a_structure(**{field: EMPTY}), captions=captions)
+
+    [violation] = evaluate(doc, a_profile())
+
+    assert (violation.rule_id, violation.severity, violation.page) == (rule_id, Severity.ERROR, 2)
+    assert "vacío" in violation.message
+
+
+@pytest.mark.parametrize("toc", [ABSENT, EMPTY])
+def test_without_a_usable_index_headings_are_not_listed(toc: Section) -> None:
+    check = TocCheck(headings_without_entry=(Heading(3, "1. Introducción"),))
+    doc = a_document(structure=a_structure(toc=toc, toc_check=check))
+
+    assert [v.rule_id for v in evaluate(doc, a_profile())] == ["EST-02"]
+
+
+def test_empty_index_severity_follows_the_requirement() -> None:
+    doc = a_document(structure=a_structure(toc=EMPTY))
+
+    def with_toc(requirement: Requirement) -> list[Severity]:
+        profile = a_profile()
+        profile = replace(profile, structure=replace(profile.structure, toc=requirement))
+        return [v.severity for v in evaluate(doc, profile)]
+
+    assert with_toc(Requirement.OPTIONAL) == [Severity.REVIEW]
+    assert with_toc(Requirement.NOT_REQUIRED) == []

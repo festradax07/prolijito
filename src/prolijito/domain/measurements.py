@@ -75,6 +75,8 @@ class Justification:
 class Section:
     present: bool
     pages: tuple[int, ...] = ()
+    empty: bool = False
+    """Solo índices: está el título, pero no se reconoció ninguna entrada con número de página."""
 
 
 @dataclass(frozen=True, slots=True)

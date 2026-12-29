@@ -272,14 +272,14 @@ humano) o ℹ️ `info`. La tabla muestra la severidad por defecto; el perfil la
 | TIP-04 | Texto justificado | ❌ si no está justificado, ❓ si lo está en parte |
 | TIP-05 | Otras familias tipográficas (código, tablas) | ❓ |
 | EST-01 | Carátula sola en la página 1 | ❌ |
-| EST-02 | Índice general | ❌ |
-| EST-03 | Índice de figuras | ❌ |
-| EST-04 | Índice de tablas | ❌ |
+| EST-02 | Índice general, con sus entradas (no vacío ni sin actualizar) | ❌ |
+| EST-03 | Índice de figuras, con sus entradas | ❌ |
+| EST-04 | Índice de tablas, con sus entradas | ❌ |
 | EST-05 | Bibliografía | ❌ |
 | EST-06 | Anexo | ℹ️ |
 | TIT-01 | Entrada del índice sin título en el cuerpo | ❌ |
 | TIT-02 | Página del índice que no coincide | ❌ |
-| TIT-03 | Título sin entrada en el índice | ❓ |
+| TIT-03 | Título sin entrada en el índice (si hay un índice con entradas) | ❓ |
 | FIG-01 | Numeración de figuras correlativa | ❌ |
 | FIG-02 | Numeración de tablas correlativa | ❌ |
 | FIG-03 | Posición del epígrafe | ❌ (❓ si no se pudo determinar) |

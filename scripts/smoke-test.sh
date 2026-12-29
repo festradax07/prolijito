@@ -48,6 +48,7 @@ check "--version informa la versión" sh -c "docker run --rm '$IMAGE' --version 
 check "profiles lista los perfiles incluidos" sh -c "docker run --rm '$IMAGE' profiles | grep -q unlp-tp2"
 check "--template genera un perfil" sh -c "docker run --rm '$IMAGE' profiles --template prueba | grep -q 'id: prueba'"
 check "un PDF que cumple → exit 0" expect_exit 0 run check cumple.pdf --profile unlp-tp2
+check "índice y tablas de varias páginas → exit 0" expect_exit 0 run check indice-largo.pdf --profile unlp-tp2
 check "interlineado simple → exit 1" expect_exit 1 run check interlineado-simple.pdf --profile unlp-tp2
 check "interlineado simple → TIP-03 en el JSON" sh -c "
   docker run --rm -u '$(id -u):$(id -g)' -v '$PDFS:/work:ro' -w /work '$IMAGE' \

@@ -1,0 +1,857 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE pdf2xml SYSTEM "pdf2xml.dtd">
+
+<pdf2xml producer="poppler" version="24.02.0">
+<page number="1" position="absolute" top="0" left="0" height="2525" width="1785">
+	<fontspec id="0" size="60" family="EZEJIK+LibertinusSerif" color="#000000"/>
+	<fontspec id="1" size="36" family="ZKKRJW+LibertinusSerif" color="#000000"/>
+<text top="538" left="556" width="673" height="68" font="0"><b>Informe con índice largo</b></text>
+<text top="931" left="761" width="263" height="41" font="1">Grupo de ejemplo</text>
+<text top="1053" left="757" width="271" height="41" font="1">1 de enero de 2026</text>
+<text top="2368" left="885" width="17" height="41" font="1">1</text>
+</page>
+<page number="2" position="absolute" top="0" left="0" height="2525" width="1785">
+	<fontspec id="2" size="50" family="EZEJIK+LibertinusSerif" color="#000000"/>
+<text top="200" left="213" width="142" height="57" font="2"><b>Índice</b></text>
+<text top="271" left="213" width="1361" height="41" font="1"><a href="indice-largo.html#4">1. Mediciones . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4</a></text>
+<text top="329" left="213" width="1361" height="41" font="1"><a href="indice-largo.html#17">Bibliografía . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 17</a></text>
+<text top="413" left="213" width="354" height="57" font="2"><b>Índice de tablas</b></text>
+<text top="484" left="213" width="1361" height="41" font="1"><a href="indice-largo.html#4">Tabla 1 Lecturas de la semana 1 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4</a></text>
+<text top="542" left="213" width="1361" height="41" font="1"><a href="indice-largo.html#4">Tabla 2 Lecturas de la semana 2 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 4</a></text>
+<text top="600" left="213" width="1361" height="41" font="1"><a href="indice-largo.html#5">Tabla 3 Lecturas de la semana 3 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5</a></text>
+<text top="658" left="213" width="1361" height="41" font="1"><a href="indice-largo.html#5">Tabla 4 Lecturas de la semana 4 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5</a></text>
+<text top="715" left="213" width="1361" height="41" font="1"><a href="indice-largo.html#5">Tabla 5 Lecturas de la semana 5 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 5</a></text>
+<text top="773" left="213" width="1361" height="41" font="1"><a href="indice-largo.html#6">Tabla 6 Lecturas de la semana 6 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6</a></text>
+<text top="831" left="213" width="1249" height="41" font="1"><a href="indice-largo.html#6">Tabla 7 Lecturas de la semana 7 en la estación de referencia y en la estación de bajo</a></text>
+<text top="889" left="353" width="1220" height="41" font="1"><a href="indice-largo.html#6">costo . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 6</a></text>
+<text top="947" left="213" width="1361" height="41" font="1"><a href="indice-largo.html#7">Tabla 8 Lecturas de la semana 8 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7</a></text>
+<text top="1005" left="213" width="1361" height="41" font="1"><a href="indice-largo.html#7">Tabla 9 Lecturas de la semana 9 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 7</a></text>
+<text top="1063" left="213" width="1361" height="41" font="1"><a href="indice-largo.html#8">Tabla 10 Lecturas de la semana 10 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8</a></text>
+<text top="1121" left="213" width="1361" height="41" font="1"><a href="indice-largo.html#8">Tabla 11 Lecturas de la semana 11 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8</a></text>
+<text top="1179" left="213" width="1361" height="41" font="1"><a href="indice-largo.html#8">Tabla 12 Lecturas de la semana 12 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 8</a></text>
+<text top="1236" left="213" width="1361" height="41" font="1"><a href="indice-largo.html#9">Tabla 13 Lecturas de la semana 13 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9</a></text>
+<text top="1294" left="213" width="1266" height="41" font="1"><a href="indice-largo.html#9">Tabla 14 Lecturas de la semana 14 en la estación de referencia y en la estación de bajo</a></text>
+<text top="1352" left="353" width="1220" height="41" font="1"><a href="indice-largo.html#9">costo . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 9</a></text>
+<text top="1410" left="213" width="1361" height="41" font="1"><a href="indice-largo.html#10">Tabla 15 Lecturas de la semana 15 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10</a></text>
+<text top="1468" left="213" width="1361" height="41" font="1"><a href="indice-largo.html#10">Tabla 16 Lecturas de la semana 16 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 10</a></text>
+<text top="1526" left="213" width="1361" height="41" font="1"><a href="indice-largo.html#11">Tabla 17 Lecturas de la semana 17 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11</a></text>
+<text top="1584" left="213" width="1361" height="41" font="1"><a href="indice-largo.html#11">Tabla 18 Lecturas de la semana 18 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 11</a></text>
+<text top="1642" left="213" width="1361" height="41" font="1"><a href="indice-largo.html#12">Tabla 19 Lecturas de la semana 19 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12</a></text>
+<text top="1700" left="213" width="1361" height="41" font="1"><a href="indice-largo.html#12">Tabla 20 Lecturas de la semana 20 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12</a></text>
+<text top="1757" left="213" width="1266" height="41" font="1"><a href="indice-largo.html#12">Tabla 21 Lecturas de la semana 21 en la estación de referencia y en la estación de bajo</a></text>
+<text top="1815" left="353" width="1220" height="41" font="1"><a href="indice-largo.html#12">costo . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 12</a></text>
+<text top="1873" left="213" width="1361" height="41" font="1"><a href="indice-largo.html#13">Tabla 22 Lecturas de la semana 22 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13</a></text>
+<text top="1931" left="213" width="1361" height="41" font="1"><a href="indice-largo.html#13">Tabla 23 Lecturas de la semana 23 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 13</a></text>
+<text top="1989" left="213" width="1361" height="41" font="1"><a href="indice-largo.html#14">Tabla 24 Lecturas de la semana 24 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14</a></text>
+<text top="2047" left="213" width="1361" height="41" font="1"><a href="indice-largo.html#14">Tabla 25 Lecturas de la semana 25 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 14</a></text>
+<text top="2105" left="213" width="1361" height="41" font="1"><a href="indice-largo.html#15">Tabla 26 Lecturas de la semana 26 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15</a></text>
+<text top="2163" left="213" width="1361" height="41" font="1"><a href="indice-largo.html#15">Tabla 27 Lecturas de la semana 27 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 15</a></text>
+<text top="2221" left="213" width="1266" height="41" font="1"><a href="indice-largo.html#16">Tabla 28 Lecturas de la semana 28 en la estación de referencia y en la estación de bajo</a></text>
+<text top="2278" left="353" width="1220" height="41" font="1"><a href="indice-largo.html#16">costo . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16</a></text>
+<text top="2368" left="885" width="17" height="41" font="1">2</text>
+</page>
+<page number="3" position="absolute" top="0" left="0" height="2525" width="1785">
+<text top="204" left="213" width="1361" height="41" font="1"><a href="indice-largo.html#16">Tabla 29 Lecturas de la semana 29 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16</a></text>
+<text top="262" left="213" width="1361" height="41" font="1"><a href="indice-largo.html#16">Tabla 30 Lecturas de la semana 30 . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . . 16</a></text>
+<text top="2368" left="885" width="17" height="41" font="1">3</text>
+</page>
+<page number="4" position="absolute" top="0" left="0" height="2525" width="1785">
+<text top="200" left="213" width="312" height="57" font="2"><b>1. Mediciones</b></text>
+<text top="264" left="213" width="1361" height="41" font="1">La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas</text>
+<text top="321" left="213" width="1361" height="41" font="1">en un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo</text>
+<text top="379" left="213" width="1361" height="41" font="1">y el consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel</text>
+<text top="437" left="213" width="1367" height="41" font="1">solar durante varias semanas sin mantenimiento. La Tabla 1 resume las lecturas de esa semana.</text>
+<text top="532" left="503" width="99" height="41" font="1">Sensor</text>
+<text top="532" left="745" width="125" height="41" font="1">Lecturas</text>
+<text top="532" left="1041" width="214" height="41" font="1">Observaciones</text>
+<text top="585" left="491" width="124" height="41" font="1">Sensor 1</text>
+<text top="585" left="791" width="33" height="41" font="1">10</text>
+<text top="585" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="639" left="491" width="124" height="41" font="1">Sensor 2</text>
+<text top="639" left="791" width="33" height="41" font="1">11</text>
+<text top="639" left="950" width="395" height="41" font="1">Lectura  validada  contra  la</text>
+<text top="697" left="950" width="395" height="41" font="1">estación  de  referencia  del</text>
+<text top="755" left="950" width="390" height="41" font="1">mismo predio, con las dife</text>
+<text top="813" left="950" width="390" height="41" font="1">rencias registradas para ca</text>
+<text top="871" left="950" width="395" height="41" font="1">librar los sensores antes de</text>
+<text top="929" left="950" width="402" height="41" font="1">cada campaña de medición.</text>
+<text top="982" left="491" width="124" height="41" font="1">Sensor 3</text>
+<text top="982" left="791" width="33" height="41" font="1">12</text>
+<text top="982" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1036" left="491" width="124" height="41" font="1">Sensor 4</text>
+<text top="1036" left="791" width="33" height="41" font="1">13</text>
+<text top="1036" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1098" left="657" width="472" height="41" font="1">Tabla 1: Lecturas de la semana 1</text>
+<text top="1178" left="213" width="1361" height="41" font="1">La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas</text>
+<text top="1235" left="213" width="1361" height="41" font="1">en un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo</text>
+<text top="1293" left="213" width="1361" height="41" font="1">y el consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel</text>
+<text top="1351" left="213" width="1367" height="41" font="1">solar durante varias semanas sin mantenimiento. La Tabla 2 resume las lecturas de esa semana.</text>
+<text top="1446" left="503" width="99" height="41" font="1">Sensor</text>
+<text top="1446" left="745" width="125" height="41" font="1">Lecturas</text>
+<text top="1446" left="1041" width="214" height="41" font="1">Observaciones</text>
+<text top="1499" left="491" width="124" height="41" font="1">Sensor 1</text>
+<text top="1499" left="791" width="33" height="41" font="1">20</text>
+<text top="1499" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1553" left="491" width="124" height="41" font="1">Sensor 2</text>
+<text top="1553" left="791" width="33" height="41" font="1">21</text>
+<text top="1553" left="950" width="395" height="41" font="1">Lectura  validada  contra  la</text>
+<text top="1611" left="950" width="395" height="41" font="1">estación  de  referencia  del</text>
+<text top="1669" left="950" width="390" height="41" font="1">mismo predio, con las dife</text>
+<text top="1727" left="950" width="390" height="41" font="1">rencias registradas para ca</text>
+<text top="1785" left="950" width="395" height="41" font="1">librar los sensores antes de</text>
+<text top="1842" left="950" width="402" height="41" font="1">cada campaña de medición.</text>
+<text top="1896" left="491" width="124" height="41" font="1">Sensor 3</text>
+<text top="1896" left="791" width="33" height="41" font="1">22</text>
+<text top="1896" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1950" left="491" width="124" height="41" font="1">Sensor 4</text>
+<text top="1950" left="791" width="33" height="41" font="1">23</text>
+<text top="1950" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="2012" left="657" width="472" height="41" font="1">Tabla 2: Lecturas de la semana 2</text>
+<text top="2091" left="213" width="1361" height="41" font="1">La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas</text>
+<text top="2149" left="213" width="1361" height="41" font="1">en un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo</text>
+<text top="2207" left="213" width="1361" height="41" font="1">y el consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel</text>
+<text top="2265" left="213" width="1367" height="41" font="1">solar durante varias semanas sin mantenimiento. La Tabla 3 resume las lecturas de esa semana.</text>
+<text top="2368" left="885" width="17" height="41" font="1">4</text>
+</page>
+<page number="5" position="absolute" top="0" left="0" height="2525" width="1785">
+<text top="219" left="503" width="99" height="41" font="1">Sensor</text>
+<text top="219" left="745" width="125" height="41" font="1">Lecturas</text>
+<text top="219" left="1041" width="214" height="41" font="1">Observaciones</text>
+<text top="273" left="491" width="124" height="41" font="1">Sensor 1</text>
+<text top="273" left="791" width="33" height="41" font="1">30</text>
+<text top="273" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="326" left="491" width="124" height="41" font="1">Sensor 2</text>
+<text top="326" left="791" width="33" height="41" font="1">31</text>
+<text top="326" left="950" width="395" height="41" font="1">Lectura  validada  contra  la</text>
+<text top="384" left="950" width="395" height="41" font="1">estación  de  referencia  del</text>
+<text top="442" left="950" width="390" height="41" font="1">mismo predio, con las dife</text>
+<text top="500" left="950" width="390" height="41" font="1">rencias registradas para ca</text>
+<text top="558" left="950" width="395" height="41" font="1">librar los sensores antes de</text>
+<text top="616" left="950" width="402" height="41" font="1">cada campaña de medición.</text>
+<text top="670" left="491" width="124" height="41" font="1">Sensor 3</text>
+<text top="670" left="791" width="33" height="41" font="1">32</text>
+<text top="670" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="723" left="491" width="124" height="41" font="1">Sensor 4</text>
+<text top="723" left="791" width="33" height="41" font="1">33</text>
+<text top="723" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="785" left="657" width="472" height="41" font="1">Tabla 3: Lecturas de la semana 3</text>
+<text top="865" left="213" width="1361" height="41" font="1">La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas</text>
+<text top="923" left="213" width="1361" height="41" font="1">en un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo</text>
+<text top="981" left="213" width="1361" height="41" font="1">y el consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel</text>
+<text top="1039" left="213" width="1367" height="41" font="1">solar durante varias semanas sin mantenimiento. La Tabla 4 resume las lecturas de esa semana.</text>
+<text top="1133" left="503" width="99" height="41" font="1">Sensor</text>
+<text top="1133" left="745" width="125" height="41" font="1">Lecturas</text>
+<text top="1133" left="1041" width="214" height="41" font="1">Observaciones</text>
+<text top="1187" left="491" width="124" height="41" font="1">Sensor 1</text>
+<text top="1187" left="791" width="33" height="41" font="1">40</text>
+<text top="1187" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1240" left="491" width="124" height="41" font="1">Sensor 2</text>
+<text top="1240" left="791" width="33" height="41" font="1">41</text>
+<text top="1240" left="950" width="395" height="41" font="1">Lectura  validada  contra  la</text>
+<text top="1298" left="950" width="395" height="41" font="1">estación  de  referencia  del</text>
+<text top="1356" left="950" width="390" height="41" font="1">mismo predio, con las dife</text>
+<text top="1414" left="950" width="390" height="41" font="1">rencias registradas para ca</text>
+<text top="1472" left="950" width="395" height="41" font="1">librar los sensores antes de</text>
+<text top="1530" left="950" width="402" height="41" font="1">cada campaña de medición.</text>
+<text top="1584" left="491" width="124" height="41" font="1">Sensor 3</text>
+<text top="1584" left="791" width="33" height="41" font="1">42</text>
+<text top="1584" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1637" left="491" width="124" height="41" font="1">Sensor 4</text>
+<text top="1637" left="791" width="33" height="41" font="1">43</text>
+<text top="1637" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1699" left="657" width="472" height="41" font="1">Tabla 4: Lecturas de la semana 4</text>
+<text top="1779" left="213" width="1361" height="41" font="1">La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas</text>
+<text top="1837" left="213" width="1361" height="41" font="1">en un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo</text>
+<text top="1895" left="213" width="1361" height="41" font="1">y el consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel</text>
+<text top="1952" left="213" width="1367" height="41" font="1">solar durante varias semanas sin mantenimiento. La Tabla 5 resume las lecturas de esa semana.</text>
+<text top="2047" left="503" width="99" height="41" font="1">Sensor</text>
+<text top="2047" left="745" width="125" height="41" font="1">Lecturas</text>
+<text top="2047" left="1041" width="214" height="41" font="1">Observaciones</text>
+<text top="2101" left="491" width="124" height="41" font="1">Sensor 1</text>
+<text top="2101" left="791" width="33" height="41" font="1">50</text>
+<text top="2101" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="2154" left="491" width="124" height="41" font="1">Sensor 2</text>
+<text top="2154" left="791" width="33" height="41" font="1">51</text>
+<text top="2154" left="950" width="395" height="41" font="1">Lectura  validada  contra  la</text>
+<text top="2212" left="950" width="395" height="41" font="1">estación  de  referencia  del</text>
+<text top="2368" left="885" width="17" height="41" font="1">5</text>
+</page>
+<page number="6" position="absolute" top="0" left="0" height="2525" width="1785">
+<text top="219" left="950" width="390" height="41" font="1">mismo predio, con las dife</text>
+<text top="277" left="950" width="390" height="41" font="1">rencias registradas para ca</text>
+<text top="335" left="950" width="395" height="41" font="1">librar los sensores antes de</text>
+<text top="393" left="950" width="402" height="41" font="1">cada campaña de medición.</text>
+<text top="446" left="491" width="124" height="41" font="1">Sensor 3</text>
+<text top="446" left="791" width="33" height="41" font="1">52</text>
+<text top="446" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="500" left="491" width="124" height="41" font="1">Sensor 4</text>
+<text top="500" left="791" width="33" height="41" font="1">53</text>
+<text top="500" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="562" left="657" width="472" height="41" font="1">Tabla 5: Lecturas de la semana 5</text>
+<text top="642" left="213" width="1361" height="41" font="1">La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas</text>
+<text top="700" left="213" width="1361" height="41" font="1">en un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo</text>
+<text top="757" left="213" width="1361" height="41" font="1">y el consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel</text>
+<text top="815" left="213" width="1367" height="41" font="1">solar durante varias semanas sin mantenimiento. La Tabla 6 resume las lecturas de esa semana.</text>
+<text top="910" left="503" width="99" height="41" font="1">Sensor</text>
+<text top="910" left="745" width="125" height="41" font="1">Lecturas</text>
+<text top="910" left="1041" width="214" height="41" font="1">Observaciones</text>
+<text top="964" left="491" width="124" height="41" font="1">Sensor 1</text>
+<text top="964" left="791" width="33" height="41" font="1">60</text>
+<text top="964" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1017" left="491" width="124" height="41" font="1">Sensor 2</text>
+<text top="1017" left="791" width="33" height="41" font="1">61</text>
+<text top="1017" left="950" width="395" height="41" font="1">Lectura  validada  contra  la</text>
+<text top="1075" left="950" width="395" height="41" font="1">estación  de  referencia  del</text>
+<text top="1133" left="950" width="390" height="41" font="1">mismo predio, con las dife</text>
+<text top="1191" left="950" width="390" height="41" font="1">rencias registradas para ca</text>
+<text top="1249" left="950" width="395" height="41" font="1">librar los sensores antes de</text>
+<text top="1307" left="950" width="402" height="41" font="1">cada campaña de medición.</text>
+<text top="1360" left="491" width="124" height="41" font="1">Sensor 3</text>
+<text top="1360" left="791" width="33" height="41" font="1">62</text>
+<text top="1360" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1414" left="491" width="124" height="41" font="1">Sensor 4</text>
+<text top="1414" left="791" width="33" height="41" font="1">63</text>
+<text top="1414" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1476" left="657" width="472" height="41" font="1">Tabla 6: Lecturas de la semana 6</text>
+<text top="1556" left="213" width="1361" height="41" font="1">La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas</text>
+<text top="1614" left="213" width="1361" height="41" font="1">en un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo</text>
+<text top="1671" left="213" width="1361" height="41" font="1">y el consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel</text>
+<text top="1729" left="213" width="1367" height="41" font="1">solar durante varias semanas sin mantenimiento. La Tabla 7 resume las lecturas de esa semana.</text>
+<text top="1824" left="503" width="99" height="41" font="1">Sensor</text>
+<text top="1824" left="745" width="125" height="41" font="1">Lecturas</text>
+<text top="1824" left="1041" width="214" height="41" font="1">Observaciones</text>
+<text top="1877" left="491" width="124" height="41" font="1">Sensor 1</text>
+<text top="1877" left="791" width="33" height="41" font="1">70</text>
+<text top="1877" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1931" left="491" width="124" height="41" font="1">Sensor 2</text>
+<text top="1931" left="791" width="33" height="41" font="1">71</text>
+<text top="1931" left="950" width="395" height="41" font="1">Lectura  validada  contra  la</text>
+<text top="1989" left="950" width="395" height="41" font="1">estación  de  referencia  del</text>
+<text top="2047" left="950" width="390" height="41" font="1">mismo predio, con las dife</text>
+<text top="2105" left="950" width="390" height="41" font="1">rencias registradas para ca</text>
+<text top="2163" left="950" width="395" height="41" font="1">librar los sensores antes de</text>
+<text top="2221" left="950" width="402" height="41" font="1">cada campaña de medición.</text>
+<text top="2368" left="885" width="17" height="41" font="1">6</text>
+</page>
+<page number="7" position="absolute" top="0" left="0" height="2525" width="1785">
+<text top="219" left="491" width="124" height="41" font="1">Sensor 3</text>
+<text top="219" left="791" width="33" height="41" font="1">72</text>
+<text top="219" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="273" left="491" width="124" height="41" font="1">Sensor 4</text>
+<text top="273" left="791" width="33" height="41" font="1">73</text>
+<text top="273" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="335" left="234" width="1318" height="41" font="1">Tabla 7: Lecturas de la semana 7 en la estación de referencia y en la estación de bajo costo</text>
+<text top="414" left="213" width="1361" height="41" font="1">La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas</text>
+<text top="472" left="213" width="1361" height="41" font="1">en un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo</text>
+<text top="530" left="213" width="1361" height="41" font="1">y el consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel</text>
+<text top="588" left="213" width="1367" height="41" font="1">solar durante varias semanas sin mantenimiento. La Tabla 8 resume las lecturas de esa semana.</text>
+<text top="683" left="503" width="99" height="41" font="1">Sensor</text>
+<text top="683" left="745" width="125" height="41" font="1">Lecturas</text>
+<text top="683" left="1041" width="214" height="41" font="1">Observaciones</text>
+<text top="736" left="491" width="124" height="41" font="1">Sensor 1</text>
+<text top="736" left="791" width="33" height="41" font="1">80</text>
+<text top="736" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="790" left="491" width="124" height="41" font="1">Sensor 2</text>
+<text top="790" left="791" width="33" height="41" font="1">81</text>
+<text top="790" left="950" width="395" height="41" font="1">Lectura  validada  contra  la</text>
+<text top="848" left="950" width="395" height="41" font="1">estación  de  referencia  del</text>
+<text top="906" left="950" width="390" height="41" font="1">mismo predio, con las dife</text>
+<text top="964" left="950" width="390" height="41" font="1">rencias registradas para ca</text>
+<text top="1021" left="950" width="395" height="41" font="1">librar los sensores antes de</text>
+<text top="1079" left="950" width="402" height="41" font="1">cada campaña de medición.</text>
+<text top="1133" left="491" width="124" height="41" font="1">Sensor 3</text>
+<text top="1133" left="791" width="33" height="41" font="1">82</text>
+<text top="1133" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1187" left="491" width="124" height="41" font="1">Sensor 4</text>
+<text top="1187" left="791" width="33" height="41" font="1">83</text>
+<text top="1187" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1249" left="657" width="472" height="41" font="1">Tabla 8: Lecturas de la semana 8</text>
+<text top="1328" left="213" width="1361" height="41" font="1">La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas</text>
+<text top="1386" left="213" width="1361" height="41" font="1">en un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo</text>
+<text top="1444" left="213" width="1361" height="41" font="1">y el consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel</text>
+<text top="1502" left="213" width="1367" height="41" font="1">solar durante varias semanas sin mantenimiento. La Tabla 9 resume las lecturas de esa semana.</text>
+<text top="1596" left="503" width="99" height="41" font="1">Sensor</text>
+<text top="1596" left="745" width="125" height="41" font="1">Lecturas</text>
+<text top="1596" left="1041" width="214" height="41" font="1">Observaciones</text>
+<text top="1650" left="491" width="124" height="41" font="1">Sensor 1</text>
+<text top="1650" left="791" width="33" height="41" font="1">90</text>
+<text top="1650" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1704" left="491" width="124" height="41" font="1">Sensor 2</text>
+<text top="1704" left="791" width="33" height="41" font="1">91</text>
+<text top="1704" left="950" width="395" height="41" font="1">Lectura  validada  contra  la</text>
+<text top="1762" left="950" width="395" height="41" font="1">estación  de  referencia  del</text>
+<text top="1820" left="950" width="390" height="41" font="1">mismo predio, con las dife</text>
+<text top="1877" left="950" width="390" height="41" font="1">rencias registradas para ca</text>
+<text top="1935" left="950" width="395" height="41" font="1">librar los sensores antes de</text>
+<text top="1993" left="950" width="402" height="41" font="1">cada campaña de medición.</text>
+<text top="2047" left="491" width="124" height="41" font="1">Sensor 3</text>
+<text top="2047" left="791" width="33" height="41" font="1">92</text>
+<text top="2047" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="2101" left="491" width="124" height="41" font="1">Sensor 4</text>
+<text top="2101" left="791" width="33" height="41" font="1">93</text>
+<text top="2101" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="2163" left="657" width="472" height="41" font="1">Tabla 9: Lecturas de la semana 9</text>
+<text top="2368" left="885" width="17" height="41" font="1">7</text>
+</page>
+<page number="8" position="absolute" top="0" left="0" height="2525" width="1785">
+<text top="204" left="213" width="1361" height="41" font="1">La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en</text>
+<text top="262" left="213" width="1361" height="41" font="1">un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el</text>
+<text top="320" left="213" width="1361" height="41" font="1">consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar</text>
+<text top="378" left="213" width="1331" height="41" font="1">durante varias semanas sin mantenimiento. La Tabla 10 resume las lecturas de esa semana.</text>
+<text top="472" left="503" width="99" height="41" font="1">Sensor</text>
+<text top="472" left="745" width="125" height="41" font="1">Lecturas</text>
+<text top="472" left="1041" width="214" height="41" font="1">Observaciones</text>
+<text top="526" left="491" width="124" height="41" font="1">Sensor 1</text>
+<text top="526" left="783" width="50" height="41" font="1">100</text>
+<text top="526" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="580" left="491" width="124" height="41" font="1">Sensor 2</text>
+<text top="580" left="783" width="50" height="41" font="1">101</text>
+<text top="580" left="950" width="395" height="41" font="1">Lectura  validada  contra  la</text>
+<text top="638" left="950" width="395" height="41" font="1">estación  de  referencia  del</text>
+<text top="695" left="950" width="390" height="41" font="1">mismo predio, con las dife</text>
+<text top="753" left="950" width="390" height="41" font="1">rencias registradas para ca</text>
+<text top="811" left="950" width="395" height="41" font="1">librar los sensores antes de</text>
+<text top="869" left="950" width="402" height="41" font="1">cada campaña de medición.</text>
+<text top="923" left="491" width="124" height="41" font="1">Sensor 3</text>
+<text top="923" left="783" width="50" height="41" font="1">102</text>
+<text top="923" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="976" left="491" width="124" height="41" font="1">Sensor 4</text>
+<text top="976" left="783" width="50" height="41" font="1">103</text>
+<text top="976" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1039" left="640" width="506" height="41" font="1">Tabla 10: Lecturas de la semana 10</text>
+<text top="1118" left="213" width="1361" height="41" font="1">La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en</text>
+<text top="1176" left="213" width="1361" height="41" font="1">un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el</text>
+<text top="1234" left="213" width="1361" height="41" font="1">consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar</text>
+<text top="1292" left="213" width="1331" height="41" font="1">durante varias semanas sin mantenimiento. La Tabla 11 resume las lecturas de esa semana.</text>
+<text top="1386" left="503" width="99" height="41" font="1">Sensor</text>
+<text top="1386" left="745" width="125" height="41" font="1">Lecturas</text>
+<text top="1386" left="1041" width="214" height="41" font="1">Observaciones</text>
+<text top="1440" left="491" width="124" height="41" font="1">Sensor 1</text>
+<text top="1440" left="783" width="50" height="41" font="1">110</text>
+<text top="1440" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1494" left="491" width="124" height="41" font="1">Sensor 2</text>
+<text top="1494" left="783" width="50" height="41" font="1">111</text>
+<text top="1494" left="950" width="395" height="41" font="1">Lectura  validada  contra  la</text>
+<text top="1551" left="950" width="395" height="41" font="1">estación  de  referencia  del</text>
+<text top="1609" left="950" width="390" height="41" font="1">mismo predio, con las dife</text>
+<text top="1667" left="950" width="390" height="41" font="1">rencias registradas para ca</text>
+<text top="1725" left="950" width="395" height="41" font="1">librar los sensores antes de</text>
+<text top="1783" left="950" width="402" height="41" font="1">cada campaña de medición.</text>
+<text top="1837" left="491" width="124" height="41" font="1">Sensor 3</text>
+<text top="1837" left="783" width="50" height="41" font="1">112</text>
+<text top="1837" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1890" left="491" width="124" height="41" font="1">Sensor 4</text>
+<text top="1890" left="783" width="50" height="41" font="1">113</text>
+<text top="1890" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1952" left="640" width="506" height="41" font="1">Tabla 11: Lecturas de la semana 11</text>
+<text top="2032" left="213" width="1361" height="41" font="1">La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en</text>
+<text top="2090" left="213" width="1361" height="41" font="1">un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el</text>
+<text top="2148" left="213" width="1361" height="41" font="1">consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar</text>
+<text top="2206" left="213" width="1331" height="41" font="1">durante varias semanas sin mantenimiento. La Tabla 12 resume las lecturas de esa semana.</text>
+<text top="2368" left="885" width="17" height="41" font="1">8</text>
+</page>
+<page number="9" position="absolute" top="0" left="0" height="2525" width="1785">
+<text top="219" left="503" width="99" height="41" font="1">Sensor</text>
+<text top="219" left="745" width="125" height="41" font="1">Lecturas</text>
+<text top="219" left="1041" width="214" height="41" font="1">Observaciones</text>
+<text top="273" left="491" width="124" height="41" font="1">Sensor 1</text>
+<text top="273" left="783" width="50" height="41" font="1">120</text>
+<text top="273" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="326" left="491" width="124" height="41" font="1">Sensor 2</text>
+<text top="326" left="783" width="50" height="41" font="1">121</text>
+<text top="326" left="950" width="395" height="41" font="1">Lectura  validada  contra  la</text>
+<text top="384" left="950" width="395" height="41" font="1">estación  de  referencia  del</text>
+<text top="442" left="950" width="390" height="41" font="1">mismo predio, con las dife</text>
+<text top="500" left="950" width="390" height="41" font="1">rencias registradas para ca</text>
+<text top="558" left="950" width="395" height="41" font="1">librar los sensores antes de</text>
+<text top="616" left="950" width="402" height="41" font="1">cada campaña de medición.</text>
+<text top="670" left="491" width="124" height="41" font="1">Sensor 3</text>
+<text top="670" left="783" width="50" height="41" font="1">122</text>
+<text top="670" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="723" left="491" width="124" height="41" font="1">Sensor 4</text>
+<text top="723" left="783" width="50" height="41" font="1">123</text>
+<text top="723" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="785" left="640" width="506" height="41" font="1">Tabla 12: Lecturas de la semana 12</text>
+<text top="865" left="213" width="1361" height="41" font="1">La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en</text>
+<text top="923" left="213" width="1361" height="41" font="1">un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el</text>
+<text top="981" left="213" width="1361" height="41" font="1">consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar</text>
+<text top="1039" left="213" width="1331" height="41" font="1">durante varias semanas sin mantenimiento. La Tabla 13 resume las lecturas de esa semana.</text>
+<text top="1133" left="503" width="99" height="41" font="1">Sensor</text>
+<text top="1133" left="745" width="125" height="41" font="1">Lecturas</text>
+<text top="1133" left="1041" width="214" height="41" font="1">Observaciones</text>
+<text top="1187" left="491" width="124" height="41" font="1">Sensor 1</text>
+<text top="1187" left="783" width="50" height="41" font="1">130</text>
+<text top="1187" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1240" left="491" width="124" height="41" font="1">Sensor 2</text>
+<text top="1240" left="783" width="50" height="41" font="1">131</text>
+<text top="1240" left="950" width="395" height="41" font="1">Lectura  validada  contra  la</text>
+<text top="1298" left="950" width="395" height="41" font="1">estación  de  referencia  del</text>
+<text top="1356" left="950" width="390" height="41" font="1">mismo predio, con las dife</text>
+<text top="1414" left="950" width="390" height="41" font="1">rencias registradas para ca</text>
+<text top="1472" left="950" width="395" height="41" font="1">librar los sensores antes de</text>
+<text top="1530" left="950" width="402" height="41" font="1">cada campaña de medición.</text>
+<text top="1584" left="491" width="124" height="41" font="1">Sensor 3</text>
+<text top="1584" left="783" width="50" height="41" font="1">132</text>
+<text top="1584" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1637" left="491" width="124" height="41" font="1">Sensor 4</text>
+<text top="1637" left="783" width="50" height="41" font="1">133</text>
+<text top="1637" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1699" left="640" width="506" height="41" font="1">Tabla 13: Lecturas de la semana 13</text>
+<text top="1779" left="213" width="1361" height="41" font="1">La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en</text>
+<text top="1837" left="213" width="1361" height="41" font="1">un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el</text>
+<text top="1895" left="213" width="1361" height="41" font="1">consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar</text>
+<text top="1952" left="213" width="1331" height="41" font="1">durante varias semanas sin mantenimiento. La Tabla 14 resume las lecturas de esa semana.</text>
+<text top="2047" left="503" width="99" height="41" font="1">Sensor</text>
+<text top="2047" left="745" width="125" height="41" font="1">Lecturas</text>
+<text top="2047" left="1041" width="214" height="41" font="1">Observaciones</text>
+<text top="2101" left="491" width="124" height="41" font="1">Sensor 1</text>
+<text top="2101" left="783" width="50" height="41" font="1">140</text>
+<text top="2101" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="2154" left="491" width="124" height="41" font="1">Sensor 2</text>
+<text top="2154" left="783" width="50" height="41" font="1">141</text>
+<text top="2154" left="950" width="395" height="41" font="1">Lectura  validada  contra  la</text>
+<text top="2212" left="950" width="395" height="41" font="1">estación  de  referencia  del</text>
+<text top="2368" left="885" width="17" height="41" font="1">9</text>
+</page>
+<page number="10" position="absolute" top="0" left="0" height="2525" width="1785">
+<text top="219" left="950" width="390" height="41" font="1">mismo predio, con las dife</text>
+<text top="277" left="950" width="390" height="41" font="1">rencias registradas para ca</text>
+<text top="335" left="950" width="395" height="41" font="1">librar los sensores antes de</text>
+<text top="393" left="950" width="402" height="41" font="1">cada campaña de medición.</text>
+<text top="446" left="491" width="124" height="41" font="1">Sensor 3</text>
+<text top="446" left="783" width="50" height="41" font="1">142</text>
+<text top="446" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="500" left="491" width="124" height="41" font="1">Sensor 4</text>
+<text top="500" left="783" width="50" height="41" font="1">143</text>
+<text top="500" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="562" left="217" width="1352" height="41" font="1">Tabla 14: Lecturas de la semana 14 en la estación de referencia y en la estación de bajo costo</text>
+<text top="642" left="213" width="1361" height="41" font="1">La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en</text>
+<text top="700" left="213" width="1361" height="41" font="1">un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el</text>
+<text top="757" left="213" width="1361" height="41" font="1">consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar</text>
+<text top="815" left="213" width="1331" height="41" font="1">durante varias semanas sin mantenimiento. La Tabla 15 resume las lecturas de esa semana.</text>
+<text top="910" left="503" width="99" height="41" font="1">Sensor</text>
+<text top="910" left="745" width="125" height="41" font="1">Lecturas</text>
+<text top="910" left="1041" width="214" height="41" font="1">Observaciones</text>
+<text top="964" left="491" width="124" height="41" font="1">Sensor 1</text>
+<text top="964" left="783" width="50" height="41" font="1">150</text>
+<text top="964" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1017" left="491" width="124" height="41" font="1">Sensor 2</text>
+<text top="1017" left="783" width="50" height="41" font="1">151</text>
+<text top="1017" left="950" width="395" height="41" font="1">Lectura  validada  contra  la</text>
+<text top="1075" left="950" width="395" height="41" font="1">estación  de  referencia  del</text>
+<text top="1133" left="950" width="390" height="41" font="1">mismo predio, con las dife</text>
+<text top="1191" left="950" width="390" height="41" font="1">rencias registradas para ca</text>
+<text top="1249" left="950" width="395" height="41" font="1">librar los sensores antes de</text>
+<text top="1307" left="950" width="402" height="41" font="1">cada campaña de medición.</text>
+<text top="1360" left="491" width="124" height="41" font="1">Sensor 3</text>
+<text top="1360" left="783" width="50" height="41" font="1">152</text>
+<text top="1360" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1414" left="491" width="124" height="41" font="1">Sensor 4</text>
+<text top="1414" left="783" width="50" height="41" font="1">153</text>
+<text top="1414" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1476" left="640" width="506" height="41" font="1">Tabla 15: Lecturas de la semana 15</text>
+<text top="1556" left="213" width="1361" height="41" font="1">La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en</text>
+<text top="1614" left="213" width="1361" height="41" font="1">un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el</text>
+<text top="1671" left="213" width="1361" height="41" font="1">consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar</text>
+<text top="1729" left="213" width="1331" height="41" font="1">durante varias semanas sin mantenimiento. La Tabla 16 resume las lecturas de esa semana.</text>
+<text top="1824" left="503" width="99" height="41" font="1">Sensor</text>
+<text top="1824" left="745" width="125" height="41" font="1">Lecturas</text>
+<text top="1824" left="1041" width="214" height="41" font="1">Observaciones</text>
+<text top="1877" left="491" width="124" height="41" font="1">Sensor 1</text>
+<text top="1877" left="783" width="50" height="41" font="1">160</text>
+<text top="1877" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1931" left="491" width="124" height="41" font="1">Sensor 2</text>
+<text top="1931" left="783" width="50" height="41" font="1">161</text>
+<text top="1931" left="950" width="395" height="41" font="1">Lectura  validada  contra  la</text>
+<text top="1989" left="950" width="395" height="41" font="1">estación  de  referencia  del</text>
+<text top="2047" left="950" width="390" height="41" font="1">mismo predio, con las dife</text>
+<text top="2105" left="950" width="390" height="41" font="1">rencias registradas para ca</text>
+<text top="2163" left="950" width="395" height="41" font="1">librar los sensores antes de</text>
+<text top="2221" left="950" width="402" height="41" font="1">cada campaña de medición.</text>
+<text top="2368" left="876" width="33" height="41" font="1">10</text>
+</page>
+<page number="11" position="absolute" top="0" left="0" height="2525" width="1785">
+<text top="219" left="491" width="124" height="41" font="1">Sensor 3</text>
+<text top="219" left="783" width="50" height="41" font="1">162</text>
+<text top="219" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="273" left="491" width="124" height="41" font="1">Sensor 4</text>
+<text top="273" left="783" width="50" height="41" font="1">163</text>
+<text top="273" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="335" left="640" width="506" height="41" font="1">Tabla 16: Lecturas de la semana 16</text>
+<text top="414" left="213" width="1361" height="41" font="1">La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en</text>
+<text top="472" left="213" width="1361" height="41" font="1">un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el</text>
+<text top="530" left="213" width="1361" height="41" font="1">consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar</text>
+<text top="588" left="213" width="1331" height="41" font="1">durante varias semanas sin mantenimiento. La Tabla 17 resume las lecturas de esa semana.</text>
+<text top="683" left="503" width="99" height="41" font="1">Sensor</text>
+<text top="683" left="745" width="125" height="41" font="1">Lecturas</text>
+<text top="683" left="1041" width="214" height="41" font="1">Observaciones</text>
+<text top="736" left="491" width="124" height="41" font="1">Sensor 1</text>
+<text top="736" left="783" width="50" height="41" font="1">170</text>
+<text top="736" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="790" left="491" width="124" height="41" font="1">Sensor 2</text>
+<text top="790" left="783" width="50" height="41" font="1">171</text>
+<text top="790" left="950" width="395" height="41" font="1">Lectura  validada  contra  la</text>
+<text top="848" left="950" width="395" height="41" font="1">estación  de  referencia  del</text>
+<text top="906" left="950" width="390" height="41" font="1">mismo predio, con las dife</text>
+<text top="964" left="950" width="390" height="41" font="1">rencias registradas para ca</text>
+<text top="1021" left="950" width="395" height="41" font="1">librar los sensores antes de</text>
+<text top="1079" left="950" width="402" height="41" font="1">cada campaña de medición.</text>
+<text top="1133" left="491" width="124" height="41" font="1">Sensor 3</text>
+<text top="1133" left="783" width="50" height="41" font="1">172</text>
+<text top="1133" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1187" left="491" width="124" height="41" font="1">Sensor 4</text>
+<text top="1187" left="783" width="50" height="41" font="1">173</text>
+<text top="1187" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1249" left="640" width="506" height="41" font="1">Tabla 17: Lecturas de la semana 17</text>
+<text top="1328" left="213" width="1361" height="41" font="1">La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en</text>
+<text top="1386" left="213" width="1361" height="41" font="1">un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el</text>
+<text top="1444" left="213" width="1361" height="41" font="1">consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar</text>
+<text top="1502" left="213" width="1331" height="41" font="1">durante varias semanas sin mantenimiento. La Tabla 18 resume las lecturas de esa semana.</text>
+<text top="1596" left="503" width="99" height="41" font="1">Sensor</text>
+<text top="1596" left="745" width="125" height="41" font="1">Lecturas</text>
+<text top="1596" left="1041" width="214" height="41" font="1">Observaciones</text>
+<text top="1650" left="491" width="124" height="41" font="1">Sensor 1</text>
+<text top="1650" left="783" width="50" height="41" font="1">180</text>
+<text top="1650" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1704" left="491" width="124" height="41" font="1">Sensor 2</text>
+<text top="1704" left="783" width="50" height="41" font="1">181</text>
+<text top="1704" left="950" width="395" height="41" font="1">Lectura  validada  contra  la</text>
+<text top="1762" left="950" width="395" height="41" font="1">estación  de  referencia  del</text>
+<text top="1820" left="950" width="390" height="41" font="1">mismo predio, con las dife</text>
+<text top="1877" left="950" width="390" height="41" font="1">rencias registradas para ca</text>
+<text top="1935" left="950" width="395" height="41" font="1">librar los sensores antes de</text>
+<text top="1993" left="950" width="402" height="41" font="1">cada campaña de medición.</text>
+<text top="2047" left="491" width="124" height="41" font="1">Sensor 3</text>
+<text top="2047" left="783" width="50" height="41" font="1">182</text>
+<text top="2047" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="2101" left="491" width="124" height="41" font="1">Sensor 4</text>
+<text top="2101" left="783" width="50" height="41" font="1">183</text>
+<text top="2101" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="2163" left="640" width="506" height="41" font="1">Tabla 18: Lecturas de la semana 18</text>
+<text top="2368" left="876" width="33" height="41" font="1">11</text>
+</page>
+<page number="12" position="absolute" top="0" left="0" height="2525" width="1785">
+<text top="204" left="213" width="1361" height="41" font="1">La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en</text>
+<text top="262" left="213" width="1361" height="41" font="1">un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el</text>
+<text top="320" left="213" width="1361" height="41" font="1">consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar</text>
+<text top="378" left="213" width="1331" height="41" font="1">durante varias semanas sin mantenimiento. La Tabla 19 resume las lecturas de esa semana.</text>
+<text top="472" left="503" width="99" height="41" font="1">Sensor</text>
+<text top="472" left="745" width="125" height="41" font="1">Lecturas</text>
+<text top="472" left="1041" width="214" height="41" font="1">Observaciones</text>
+<text top="526" left="491" width="124" height="41" font="1">Sensor 1</text>
+<text top="526" left="783" width="50" height="41" font="1">190</text>
+<text top="526" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="580" left="491" width="124" height="41" font="1">Sensor 2</text>
+<text top="580" left="783" width="50" height="41" font="1">191</text>
+<text top="580" left="950" width="395" height="41" font="1">Lectura  validada  contra  la</text>
+<text top="638" left="950" width="395" height="41" font="1">estación  de  referencia  del</text>
+<text top="695" left="950" width="390" height="41" font="1">mismo predio, con las dife</text>
+<text top="753" left="950" width="390" height="41" font="1">rencias registradas para ca</text>
+<text top="811" left="950" width="395" height="41" font="1">librar los sensores antes de</text>
+<text top="869" left="950" width="402" height="41" font="1">cada campaña de medición.</text>
+<text top="923" left="491" width="124" height="41" font="1">Sensor 3</text>
+<text top="923" left="783" width="50" height="41" font="1">192</text>
+<text top="923" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="976" left="491" width="124" height="41" font="1">Sensor 4</text>
+<text top="976" left="783" width="50" height="41" font="1">193</text>
+<text top="976" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1039" left="640" width="506" height="41" font="1">Tabla 19: Lecturas de la semana 19</text>
+<text top="1118" left="213" width="1361" height="41" font="1">La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en</text>
+<text top="1176" left="213" width="1361" height="41" font="1">un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el</text>
+<text top="1234" left="213" width="1361" height="41" font="1">consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar</text>
+<text top="1292" left="213" width="1331" height="41" font="1">durante varias semanas sin mantenimiento. La Tabla 20 resume las lecturas de esa semana.</text>
+<text top="1386" left="503" width="99" height="41" font="1">Sensor</text>
+<text top="1386" left="745" width="125" height="41" font="1">Lecturas</text>
+<text top="1386" left="1041" width="214" height="41" font="1">Observaciones</text>
+<text top="1440" left="491" width="124" height="41" font="1">Sensor 1</text>
+<text top="1440" left="783" width="50" height="41" font="1">200</text>
+<text top="1440" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1494" left="491" width="124" height="41" font="1">Sensor 2</text>
+<text top="1494" left="783" width="50" height="41" font="1">201</text>
+<text top="1494" left="950" width="395" height="41" font="1">Lectura  validada  contra  la</text>
+<text top="1551" left="950" width="395" height="41" font="1">estación  de  referencia  del</text>
+<text top="1609" left="950" width="390" height="41" font="1">mismo predio, con las dife</text>
+<text top="1667" left="950" width="390" height="41" font="1">rencias registradas para ca</text>
+<text top="1725" left="950" width="395" height="41" font="1">librar los sensores antes de</text>
+<text top="1783" left="950" width="402" height="41" font="1">cada campaña de medición.</text>
+<text top="1837" left="491" width="124" height="41" font="1">Sensor 3</text>
+<text top="1837" left="783" width="50" height="41" font="1">202</text>
+<text top="1837" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1890" left="491" width="124" height="41" font="1">Sensor 4</text>
+<text top="1890" left="783" width="50" height="41" font="1">203</text>
+<text top="1890" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1952" left="640" width="506" height="41" font="1">Tabla 20: Lecturas de la semana 20</text>
+<text top="2032" left="213" width="1361" height="41" font="1">La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en</text>
+<text top="2090" left="213" width="1361" height="41" font="1">un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el</text>
+<text top="2148" left="213" width="1361" height="41" font="1">consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar</text>
+<text top="2206" left="213" width="1331" height="41" font="1">durante varias semanas sin mantenimiento. La Tabla 21 resume las lecturas de esa semana.</text>
+<text top="2368" left="876" width="33" height="41" font="1">12</text>
+</page>
+<page number="13" position="absolute" top="0" left="0" height="2525" width="1785">
+<text top="219" left="503" width="99" height="41" font="1">Sensor</text>
+<text top="219" left="745" width="125" height="41" font="1">Lecturas</text>
+<text top="219" left="1041" width="214" height="41" font="1">Observaciones</text>
+<text top="273" left="491" width="124" height="41" font="1">Sensor 1</text>
+<text top="273" left="783" width="50" height="41" font="1">210</text>
+<text top="273" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="326" left="491" width="124" height="41" font="1">Sensor 2</text>
+<text top="326" left="783" width="50" height="41" font="1">211</text>
+<text top="326" left="950" width="395" height="41" font="1">Lectura  validada  contra  la</text>
+<text top="384" left="950" width="395" height="41" font="1">estación  de  referencia  del</text>
+<text top="442" left="950" width="390" height="41" font="1">mismo predio, con las dife</text>
+<text top="500" left="950" width="390" height="41" font="1">rencias registradas para ca</text>
+<text top="558" left="950" width="395" height="41" font="1">librar los sensores antes de</text>
+<text top="616" left="950" width="402" height="41" font="1">cada campaña de medición.</text>
+<text top="670" left="491" width="124" height="41" font="1">Sensor 3</text>
+<text top="670" left="783" width="50" height="41" font="1">212</text>
+<text top="670" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="723" left="491" width="124" height="41" font="1">Sensor 4</text>
+<text top="723" left="783" width="50" height="41" font="1">213</text>
+<text top="723" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="785" left="217" width="1352" height="41" font="1">Tabla 21: Lecturas de la semana 21 en la estación de referencia y en la estación de bajo costo</text>
+<text top="865" left="213" width="1361" height="41" font="1">La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en</text>
+<text top="923" left="213" width="1361" height="41" font="1">un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el</text>
+<text top="981" left="213" width="1361" height="41" font="1">consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar</text>
+<text top="1039" left="213" width="1331" height="41" font="1">durante varias semanas sin mantenimiento. La Tabla 22 resume las lecturas de esa semana.</text>
+<text top="1133" left="503" width="99" height="41" font="1">Sensor</text>
+<text top="1133" left="745" width="125" height="41" font="1">Lecturas</text>
+<text top="1133" left="1041" width="214" height="41" font="1">Observaciones</text>
+<text top="1187" left="491" width="124" height="41" font="1">Sensor 1</text>
+<text top="1187" left="783" width="50" height="41" font="1">220</text>
+<text top="1187" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1240" left="491" width="124" height="41" font="1">Sensor 2</text>
+<text top="1240" left="783" width="50" height="41" font="1">221</text>
+<text top="1240" left="950" width="395" height="41" font="1">Lectura  validada  contra  la</text>
+<text top="1298" left="950" width="395" height="41" font="1">estación  de  referencia  del</text>
+<text top="1356" left="950" width="390" height="41" font="1">mismo predio, con las dife</text>
+<text top="1414" left="950" width="390" height="41" font="1">rencias registradas para ca</text>
+<text top="1472" left="950" width="395" height="41" font="1">librar los sensores antes de</text>
+<text top="1530" left="950" width="402" height="41" font="1">cada campaña de medición.</text>
+<text top="1584" left="491" width="124" height="41" font="1">Sensor 3</text>
+<text top="1584" left="783" width="50" height="41" font="1">222</text>
+<text top="1584" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1637" left="491" width="124" height="41" font="1">Sensor 4</text>
+<text top="1637" left="783" width="50" height="41" font="1">223</text>
+<text top="1637" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1699" left="640" width="506" height="41" font="1">Tabla 22: Lecturas de la semana 22</text>
+<text top="1779" left="213" width="1361" height="41" font="1">La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en</text>
+<text top="1837" left="213" width="1361" height="41" font="1">un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el</text>
+<text top="1895" left="213" width="1361" height="41" font="1">consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar</text>
+<text top="1952" left="213" width="1331" height="41" font="1">durante varias semanas sin mantenimiento. La Tabla 23 resume las lecturas de esa semana.</text>
+<text top="2047" left="503" width="99" height="41" font="1">Sensor</text>
+<text top="2047" left="745" width="125" height="41" font="1">Lecturas</text>
+<text top="2047" left="1041" width="214" height="41" font="1">Observaciones</text>
+<text top="2101" left="491" width="124" height="41" font="1">Sensor 1</text>
+<text top="2101" left="783" width="50" height="41" font="1">230</text>
+<text top="2101" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="2154" left="491" width="124" height="41" font="1">Sensor 2</text>
+<text top="2154" left="783" width="50" height="41" font="1">231</text>
+<text top="2154" left="950" width="395" height="41" font="1">Lectura  validada  contra  la</text>
+<text top="2212" left="950" width="395" height="41" font="1">estación  de  referencia  del</text>
+<text top="2368" left="876" width="33" height="41" font="1">13</text>
+</page>
+<page number="14" position="absolute" top="0" left="0" height="2525" width="1785">
+<text top="219" left="950" width="390" height="41" font="1">mismo predio, con las dife</text>
+<text top="277" left="950" width="390" height="41" font="1">rencias registradas para ca</text>
+<text top="335" left="950" width="395" height="41" font="1">librar los sensores antes de</text>
+<text top="393" left="950" width="402" height="41" font="1">cada campaña de medición.</text>
+<text top="446" left="491" width="124" height="41" font="1">Sensor 3</text>
+<text top="446" left="783" width="50" height="41" font="1">232</text>
+<text top="446" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="500" left="491" width="124" height="41" font="1">Sensor 4</text>
+<text top="500" left="783" width="50" height="41" font="1">233</text>
+<text top="500" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="562" left="640" width="506" height="41" font="1">Tabla 23: Lecturas de la semana 23</text>
+<text top="642" left="213" width="1361" height="41" font="1">La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en</text>
+<text top="700" left="213" width="1361" height="41" font="1">un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el</text>
+<text top="757" left="213" width="1361" height="41" font="1">consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar</text>
+<text top="815" left="213" width="1331" height="41" font="1">durante varias semanas sin mantenimiento. La Tabla 24 resume las lecturas de esa semana.</text>
+<text top="910" left="503" width="99" height="41" font="1">Sensor</text>
+<text top="910" left="745" width="125" height="41" font="1">Lecturas</text>
+<text top="910" left="1041" width="214" height="41" font="1">Observaciones</text>
+<text top="964" left="491" width="124" height="41" font="1">Sensor 1</text>
+<text top="964" left="783" width="50" height="41" font="1">240</text>
+<text top="964" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1017" left="491" width="124" height="41" font="1">Sensor 2</text>
+<text top="1017" left="783" width="50" height="41" font="1">241</text>
+<text top="1017" left="950" width="395" height="41" font="1">Lectura  validada  contra  la</text>
+<text top="1075" left="950" width="395" height="41" font="1">estación  de  referencia  del</text>
+<text top="1133" left="950" width="390" height="41" font="1">mismo predio, con las dife</text>
+<text top="1191" left="950" width="390" height="41" font="1">rencias registradas para ca</text>
+<text top="1249" left="950" width="395" height="41" font="1">librar los sensores antes de</text>
+<text top="1307" left="950" width="402" height="41" font="1">cada campaña de medición.</text>
+<text top="1360" left="491" width="124" height="41" font="1">Sensor 3</text>
+<text top="1360" left="783" width="50" height="41" font="1">242</text>
+<text top="1360" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1414" left="491" width="124" height="41" font="1">Sensor 4</text>
+<text top="1414" left="783" width="50" height="41" font="1">243</text>
+<text top="1414" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1476" left="640" width="506" height="41" font="1">Tabla 24: Lecturas de la semana 24</text>
+<text top="1556" left="213" width="1361" height="41" font="1">La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en</text>
+<text top="1614" left="213" width="1361" height="41" font="1">un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el</text>
+<text top="1671" left="213" width="1361" height="41" font="1">consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar</text>
+<text top="1729" left="213" width="1331" height="41" font="1">durante varias semanas sin mantenimiento. La Tabla 25 resume las lecturas de esa semana.</text>
+<text top="1824" left="503" width="99" height="41" font="1">Sensor</text>
+<text top="1824" left="745" width="125" height="41" font="1">Lecturas</text>
+<text top="1824" left="1041" width="214" height="41" font="1">Observaciones</text>
+<text top="1877" left="491" width="124" height="41" font="1">Sensor 1</text>
+<text top="1877" left="783" width="50" height="41" font="1">250</text>
+<text top="1877" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1931" left="491" width="124" height="41" font="1">Sensor 2</text>
+<text top="1931" left="783" width="50" height="41" font="1">251</text>
+<text top="1931" left="950" width="395" height="41" font="1">Lectura  validada  contra  la</text>
+<text top="1989" left="950" width="395" height="41" font="1">estación  de  referencia  del</text>
+<text top="2047" left="950" width="390" height="41" font="1">mismo predio, con las dife</text>
+<text top="2105" left="950" width="390" height="41" font="1">rencias registradas para ca</text>
+<text top="2163" left="950" width="395" height="41" font="1">librar los sensores antes de</text>
+<text top="2221" left="950" width="402" height="41" font="1">cada campaña de medición.</text>
+<text top="2368" left="876" width="33" height="41" font="1">14</text>
+</page>
+<page number="15" position="absolute" top="0" left="0" height="2525" width="1785">
+<text top="219" left="491" width="124" height="41" font="1">Sensor 3</text>
+<text top="219" left="783" width="50" height="41" font="1">252</text>
+<text top="219" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="273" left="491" width="124" height="41" font="1">Sensor 4</text>
+<text top="273" left="783" width="50" height="41" font="1">253</text>
+<text top="273" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="335" left="640" width="506" height="41" font="1">Tabla 25: Lecturas de la semana 25</text>
+<text top="414" left="213" width="1361" height="41" font="1">La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en</text>
+<text top="472" left="213" width="1361" height="41" font="1">un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el</text>
+<text top="530" left="213" width="1361" height="41" font="1">consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar</text>
+<text top="588" left="213" width="1331" height="41" font="1">durante varias semanas sin mantenimiento. La Tabla 26 resume las lecturas de esa semana.</text>
+<text top="683" left="503" width="99" height="41" font="1">Sensor</text>
+<text top="683" left="745" width="125" height="41" font="1">Lecturas</text>
+<text top="683" left="1041" width="214" height="41" font="1">Observaciones</text>
+<text top="736" left="491" width="124" height="41" font="1">Sensor 1</text>
+<text top="736" left="783" width="50" height="41" font="1">260</text>
+<text top="736" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="790" left="491" width="124" height="41" font="1">Sensor 2</text>
+<text top="790" left="783" width="50" height="41" font="1">261</text>
+<text top="790" left="950" width="395" height="41" font="1">Lectura  validada  contra  la</text>
+<text top="848" left="950" width="395" height="41" font="1">estación  de  referencia  del</text>
+<text top="906" left="950" width="390" height="41" font="1">mismo predio, con las dife</text>
+<text top="964" left="950" width="390" height="41" font="1">rencias registradas para ca</text>
+<text top="1021" left="950" width="395" height="41" font="1">librar los sensores antes de</text>
+<text top="1079" left="950" width="402" height="41" font="1">cada campaña de medición.</text>
+<text top="1133" left="491" width="124" height="41" font="1">Sensor 3</text>
+<text top="1133" left="783" width="50" height="41" font="1">262</text>
+<text top="1133" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1187" left="491" width="124" height="41" font="1">Sensor 4</text>
+<text top="1187" left="783" width="50" height="41" font="1">263</text>
+<text top="1187" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1249" left="640" width="506" height="41" font="1">Tabla 26: Lecturas de la semana 26</text>
+<text top="1328" left="213" width="1361" height="41" font="1">La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en</text>
+<text top="1386" left="213" width="1361" height="41" font="1">un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el</text>
+<text top="1444" left="213" width="1361" height="41" font="1">consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar</text>
+<text top="1502" left="213" width="1331" height="41" font="1">durante varias semanas sin mantenimiento. La Tabla 27 resume las lecturas de esa semana.</text>
+<text top="1596" left="503" width="99" height="41" font="1">Sensor</text>
+<text top="1596" left="745" width="125" height="41" font="1">Lecturas</text>
+<text top="1596" left="1041" width="214" height="41" font="1">Observaciones</text>
+<text top="1650" left="491" width="124" height="41" font="1">Sensor 1</text>
+<text top="1650" left="783" width="50" height="41" font="1">270</text>
+<text top="1650" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1704" left="491" width="124" height="41" font="1">Sensor 2</text>
+<text top="1704" left="783" width="50" height="41" font="1">271</text>
+<text top="1704" left="950" width="395" height="41" font="1">Lectura  validada  contra  la</text>
+<text top="1762" left="950" width="395" height="41" font="1">estación  de  referencia  del</text>
+<text top="1820" left="950" width="390" height="41" font="1">mismo predio, con las dife</text>
+<text top="1877" left="950" width="390" height="41" font="1">rencias registradas para ca</text>
+<text top="1935" left="950" width="395" height="41" font="1">librar los sensores antes de</text>
+<text top="1993" left="950" width="402" height="41" font="1">cada campaña de medición.</text>
+<text top="2047" left="491" width="124" height="41" font="1">Sensor 3</text>
+<text top="2047" left="783" width="50" height="41" font="1">272</text>
+<text top="2047" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="2101" left="491" width="124" height="41" font="1">Sensor 4</text>
+<text top="2101" left="783" width="50" height="41" font="1">273</text>
+<text top="2101" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="2163" left="640" width="506" height="41" font="1">Tabla 27: Lecturas de la semana 27</text>
+<text top="2368" left="876" width="33" height="41" font="1">15</text>
+</page>
+<page number="16" position="absolute" top="0" left="0" height="2525" width="1785">
+<text top="204" left="213" width="1361" height="41" font="1">La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en</text>
+<text top="262" left="213" width="1361" height="41" font="1">un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el</text>
+<text top="320" left="213" width="1361" height="41" font="1">consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar</text>
+<text top="378" left="213" width="1331" height="41" font="1">durante varias semanas sin mantenimiento. La Tabla 28 resume las lecturas de esa semana.</text>
+<text top="472" left="503" width="99" height="41" font="1">Sensor</text>
+<text top="472" left="745" width="125" height="41" font="1">Lecturas</text>
+<text top="472" left="1041" width="214" height="41" font="1">Observaciones</text>
+<text top="526" left="491" width="124" height="41" font="1">Sensor 1</text>
+<text top="526" left="783" width="50" height="41" font="1">280</text>
+<text top="526" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="580" left="491" width="124" height="41" font="1">Sensor 2</text>
+<text top="580" left="783" width="50" height="41" font="1">281</text>
+<text top="580" left="950" width="395" height="41" font="1">Lectura  validada  contra  la</text>
+<text top="638" left="950" width="395" height="41" font="1">estación  de  referencia  del</text>
+<text top="695" left="950" width="390" height="41" font="1">mismo predio, con las dife</text>
+<text top="753" left="950" width="390" height="41" font="1">rencias registradas para ca</text>
+<text top="811" left="950" width="395" height="41" font="1">librar los sensores antes de</text>
+<text top="869" left="950" width="402" height="41" font="1">cada campaña de medición.</text>
+<text top="923" left="491" width="124" height="41" font="1">Sensor 3</text>
+<text top="923" left="783" width="50" height="41" font="1">282</text>
+<text top="923" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="976" left="491" width="124" height="41" font="1">Sensor 4</text>
+<text top="976" left="783" width="50" height="41" font="1">283</text>
+<text top="976" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1039" left="217" width="1352" height="41" font="1">Tabla 28: Lecturas de la semana 28 en la estación de referencia y en la estación de bajo costo</text>
+<text top="1118" left="213" width="1361" height="41" font="1">La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en</text>
+<text top="1176" left="213" width="1361" height="41" font="1">un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el</text>
+<text top="1234" left="213" width="1361" height="41" font="1">consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar</text>
+<text top="1292" left="213" width="1331" height="41" font="1">durante varias semanas sin mantenimiento. La Tabla 29 resume las lecturas de esa semana.</text>
+<text top="1386" left="503" width="99" height="41" font="1">Sensor</text>
+<text top="1386" left="745" width="125" height="41" font="1">Lecturas</text>
+<text top="1386" left="1041" width="214" height="41" font="1">Observaciones</text>
+<text top="1440" left="491" width="124" height="41" font="1">Sensor 1</text>
+<text top="1440" left="783" width="50" height="41" font="1">290</text>
+<text top="1440" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1494" left="491" width="124" height="41" font="1">Sensor 2</text>
+<text top="1494" left="783" width="50" height="41" font="1">291</text>
+<text top="1494" left="950" width="395" height="41" font="1">Lectura  validada  contra  la</text>
+<text top="1551" left="950" width="395" height="41" font="1">estación  de  referencia  del</text>
+<text top="1609" left="950" width="390" height="41" font="1">mismo predio, con las dife</text>
+<text top="1667" left="950" width="390" height="41" font="1">rencias registradas para ca</text>
+<text top="1725" left="950" width="395" height="41" font="1">librar los sensores antes de</text>
+<text top="1783" left="950" width="402" height="41" font="1">cada campaña de medición.</text>
+<text top="1837" left="491" width="124" height="41" font="1">Sensor 3</text>
+<text top="1837" left="783" width="50" height="41" font="1">292</text>
+<text top="1837" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1890" left="491" width="124" height="41" font="1">Sensor 4</text>
+<text top="1890" left="783" width="50" height="41" font="1">293</text>
+<text top="1890" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="1952" left="640" width="506" height="41" font="1">Tabla 29: Lecturas de la semana 29</text>
+<text top="2032" left="213" width="1361" height="41" font="1">La estación mide temperatura, humedad y presión cada cinco minutos y publica las lecturas en</text>
+<text top="2090" left="213" width="1361" height="41" font="1">un servidor central que las almacena como series de tiempo. El diseño prioriza el bajo costo y el</text>
+<text top="2148" left="213" width="1361" height="41" font="1">consumo reducido, de modo que el equipo funcione con una batería pequeña y un panel solar</text>
+<text top="2206" left="213" width="1331" height="41" font="1">durante varias semanas sin mantenimiento. La Tabla 30 resume las lecturas de esa semana.</text>
+<text top="2368" left="876" width="33" height="41" font="1">16</text>
+</page>
+<page number="17" position="absolute" top="0" left="0" height="2525" width="1785">
+<text top="219" left="503" width="99" height="41" font="1">Sensor</text>
+<text top="219" left="745" width="125" height="41" font="1">Lecturas</text>
+<text top="219" left="1041" width="214" height="41" font="1">Observaciones</text>
+<text top="273" left="491" width="124" height="41" font="1">Sensor 1</text>
+<text top="273" left="783" width="50" height="41" font="1">300</text>
+<text top="273" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="326" left="491" width="124" height="41" font="1">Sensor 2</text>
+<text top="326" left="783" width="50" height="41" font="1">301</text>
+<text top="326" left="950" width="395" height="41" font="1">Lectura  validada  contra  la</text>
+<text top="384" left="950" width="395" height="41" font="1">estación  de  referencia  del</text>
+<text top="442" left="950" width="390" height="41" font="1">mismo predio, con las dife</text>
+<text top="500" left="950" width="390" height="41" font="1">rencias registradas para ca</text>
+<text top="558" left="950" width="395" height="41" font="1">librar los sensores antes de</text>
+<text top="616" left="950" width="402" height="41" font="1">cada campaña de medición.</text>
+<text top="670" left="491" width="124" height="41" font="1">Sensor 3</text>
+<text top="670" left="783" width="50" height="41" font="1">302</text>
+<text top="670" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="723" left="491" width="124" height="41" font="1">Sensor 4</text>
+<text top="723" left="783" width="50" height="41" font="1">303</text>
+<text top="723" left="1043" width="210" height="41" font="1">Sin novedades</text>
+<text top="785" left="640" width="506" height="41" font="1">Tabla 30: Lecturas de la semana 30</text>
+<text top="870" left="213" width="272" height="57" font="2"><b>Bibliografía</b></text>
+<text top="933" left="213" width="1039" height="41" font="1">Autor de ejemplo. Título de una obra ficticia. Editorial de prueba, 2025.</text>
+<text top="2368" left="876" width="33" height="41" font="1">17</text>
+</page>
+<outline>
+<item page="4">Mediciones</item>
+<item page="17">Bibliografía</item>
+</outline>
+</pdf2xml>

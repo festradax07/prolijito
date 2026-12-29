@@ -29,6 +29,9 @@ def check_headings(m: Measurements, _: Profile) -> Iterator[Violation]:
             measured=f"p. {pages(mismatch.actual_pages)}",
             autofixable=True,
         )
+    # Sin índice, o vacío, ya lo marca EST-02: no se repite por cada título.
+    if not m.structure.toc.present or m.structure.toc.empty:
+        return
     for heading in toc.headings_without_entry:
         yield Violation(
             "TIT-03",

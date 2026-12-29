@@ -17,7 +17,13 @@ from dataclasses import dataclass, replace
 
 from prolijito.adapters.pdf.poppler import Line, Page
 from prolijito.adapters.pdf.structure import IndexEntry, is_multicolumn
-from prolijito.adapters.pdf.text import CAPTION
+from prolijito.adapters.pdf.text import (
+    BULLET,
+    CAPTION,
+    LEADERS,
+    caption_kind,
+    find_caption,
+)
 from prolijito.domain import Caption, CaptionKind, Captions, PageLocation
 
 CAPTION_TEXT_CHARS = 90
@@ -26,13 +32,15 @@ EDGE_SLACK_PT = 5
 TABLE_CONTEXT_PT = 220  # una tabla a más de 220 pt del epígrafe no es la suya
 MIN_TABLE_ROWS = 3  # 3 o más filas con varias columnas: tabla
 MAX_WRAPPED_LINES = 4  # líneas de una sola columna dentro de una tabla: celdas de varias líneas
+CELL_LINE_GAP_PT = 16  # renglones de una misma celda: más juntos que un párrafo nuevo
+INNER_CELL_GAP_RATIO = 1.9  # alineado con una columna interior alcanza con interlineado 1,5
 EDGE_LINES = 1  # una tabla toca el borde de la página si a lo sumo la separa 1 línea (el número)
 COLUMN_ALIGN_PT = 3  # dos filas comparten columna si una celda empieza a ±3 pt
 ALIGNED_ROWS_SHARE = 0.6  # en una tabla, al menos el 60 % de las filas comparte una columna
+SAME_SIZE_PT = 0.5
 ROW_HEIGHT_PT = 15
 LARGE_IMAGE_WIDTH_PT, LARGE_IMAGE_HEIGHT_PT = 100, 60
 REFERENCE_LOOKAHEAD = 60
-_TABLE_WORDS = ("tabla", "cuadro")
 _REFERENCE_WORDS = {
     CaptionKind.FIGURE: r"Figura|Fig\.|Imagen|Gr[aá]fico|Ilustraci[oó]n",
     CaptionKind.TABLE: r"Tabla|Cuadro",
@@ -86,8 +94,8 @@ def measure_captions(
         _Found(_caption(page, line, match, context), _line_top(page, line.text))
         for page in pages
         if page.number not in index_pages
-        for line in page.lines
-        if (match := CAPTION.match(line.text))
+        for i, line in enumerate(page.lines)
+        if (match := _caption_at(page, i)) and not LEADERS.search(line.text)
     ]
     tables = _join_across_pages(
         [
@@ -112,9 +120,19 @@ def measure_captions(
 # ---------- epígrafes ----------
 
 
+def _caption_at(page: Page, i: int) -> re.Match[str] | None:
+    line, previous = page.lines[i], page.lines[i - 1] if i else None
+    # Un párrafo (o el texto de una viñeta) sigue en el mismo margen y con el mismo tamaño.
+    same_paragraph = (
+        previous is not None
+        and any(abs(f.left - line.left) <= COLUMN_ALIGN_PT for f in previous.fragments)
+        and abs(previous.size - line.size) < SAME_SIZE_PT
+    )
+    return find_caption(line.text, previous.text if previous and same_paragraph else "")
+
+
 def _key(match: re.Match[str]) -> CaptionKey:
-    word = match.group(1).lower()
-    kind = CaptionKind.TABLE if word in _TABLE_WORDS else CaptionKind.FIGURE
+    kind = caption_kind(match.string) or CaptionKind.FIGURE
     return kind, match.group(2).upper(), int(match.group(3))
 
 
@@ -196,27 +214,76 @@ def _has_caption(
 
 def _geometric_tables(pages: Sequence[Page], index_pages: Collection[int]) -> list[_Table]:
     """Bloques de filas con varias columnas alineadas. Las celdas de varias líneas no cortan el
-    bloque; un epígrafe sí."""
+    bloque, por largas que sean si están en una columna interior; un epígrafe sí."""
     tables = []
     for page in pages:
         if page.number in index_pages:
             continue
         rows: list[int] = []
+        loose = 0  # líneas desde la última fila que podrían no ser de la tabla
         for i, line in enumerate(page.lines):
             if is_multicolumn(line):
                 rows.append(i)
-            elif rows and (CAPTION.match(line.text) or i - rows[-1] > MAX_WRAPPED_LINES):
-                tables += _table(page, rows)
-                rows = []
+                loose = 0
+            elif rows:
+                loose += not _continues_inner_cell(page, rows, i)
+                if _caption_at(page, i) or loose > MAX_WRAPPED_LINES:
+                    tables += _table(page, rows)
+                    rows, loose = [], 0
         tables += _table(page, rows)
     return tables
+
+
+def _cell_starts(line: Line) -> list[float]:
+    """Dónde empieza cada fragmento. La sangría entre una viñeta y su texto no es una columna."""
+    first, *rest = [f for f in line.fragments if f.text.strip()]
+    is_bullet = BULLET.match(f"{first.text.strip()} ")
+    return [first.left, *(f.left for f in (rest[1:] if is_bullet else rest))]
+
+
+def _continues_inner_cell(page: Page, rows: Sequence[int], i: int) -> bool:
+    """Un renglón pegado al anterior y alineado con una columna que no es la primera."""
+    line, previous = page.lines[i], page.lines[i - 1]
+    return line.top - previous.top <= INNER_CELL_GAP_RATIO * line.size and any(
+        abs(line.left - start) <= COLUMN_ALIGN_PT
+        for row in rows
+        for start in _cell_starts(page.lines[row])[1:]
+    )
+
+
+def _reaches_top(page: Page, rows: Sequence[int]) -> bool:
+    """Antes de la primera fila solo está el encabezado o el final de una celda ya empezada.
+
+    Esa celda puede no compartir margen con las filas que siguen (texto centrado): alcanza con que
+    empiece a partir de la segunda columna."""
+    inner_starts = [start for row in rows for start in _cell_starts(page.lines[row])[1:]]
+    second_column = min(inner_starts, default=page.width)
+    start = rows[0]
+    while (
+        start > 0
+        and page.lines[start - 1].left >= second_column - COLUMN_ALIGN_PT
+        and not _caption_at(page, start - 1)
+    ):
+        start -= 1
+    return start <= EDGE_LINES
+
+
+def _reaches_bottom(page: Page, rows: Sequence[int]) -> bool:
+    """Después de la última fila solo quedan los renglones de sus celdas y el pie de página."""
+    end = rows[-1]
+    for i in range(end + 1, len(page.lines)):
+        close = page.lines[i].top - page.lines[i - 1].top <= CELL_LINE_GAP_PT
+        if _caption_at(page, i) or not (close or _continues_inner_cell(page, rows, i)):
+            break
+        end = i
+    return len(page.lines) - 1 - end <= EDGE_LINES
 
 
 def _table(page: Page, rows: Sequence[int]) -> list[_Table]:
     if not rows:
         return []
-    at_top = rows[0] <= EDGE_LINES
-    at_bottom = len(page.lines) - 1 - rows[-1] <= EDGE_LINES
+    at_top = _reaches_top(page, rows)
+    at_bottom = _reaches_bottom(page, rows)
     partial = len(rows) < MIN_TABLE_ROWS
     if (partial and not (at_top or at_bottom)) or (not partial and not _aligned(page, rows)):
         return []
@@ -234,9 +301,7 @@ def _table(page: Page, rows: Sequence[int]) -> list[_Table]:
 
 def _aligned(page: Page, rows: Sequence[int]) -> bool:
     """Las columnas de una tabla están alineadas; los huecos de un texto justificado, no."""
-    starts = [
-        [f.left for f in sorted(page.lines[i].fragments, key=lambda f: f.left)[1:]] for i in rows
-    ]
+    starts = [_cell_starts(page.lines[i])[1:] for i in rows]
     needed = max(2, math.ceil(ALIGNED_ROWS_SHARE * len(rows)))
     return any(
         sum(any(abs(x - left) <= COLUMN_ALIGN_PT for x in row) for row in starts) >= needed
@@ -249,12 +314,17 @@ def _join_across_pages(tables: list[_Table]) -> list[_Table]:
     """Una tabla que termina al pie de una página y sigue al principio de la siguiente es una sola:
     alcanza con que una de sus partes tenga epígrafe."""
     joined = list(tables)
-    for i, end in enumerate(joined):
-        for j, start in enumerate(joined):
-            continues = end.at_page_bottom and start.at_page_top and start.page == end.page + 1
-            if continues and (end.captioned or start.captioned):
-                joined[i] = replace(end, captioned=True)
-                joined[j] = replace(start, captioned=True)
+    pairs = [
+        (i, j)
+        for i, end in enumerate(joined)
+        for j, start in enumerate(joined)
+        if end.at_page_bottom and start.at_page_top and start.page == end.page + 1
+    ]
+    # Ida y vuelta: en una tabla de tres o más páginas, el epígrafe puede estar en cualquiera.
+    for i, j in [*pairs, *reversed(pairs)]:
+        if joined[i].captioned or joined[j].captioned:
+            joined[i] = replace(joined[i], captioned=True)
+            joined[j] = replace(joined[j], captioned=True)
     return joined
 
 
@@ -279,13 +349,13 @@ def _references(kind: CaptionKind, label: str, texts: Sequence[str]) -> int:
     """Menciones por número ("como muestra la Figura 2"), sin contar la línea del epígrafe."""
     text = "\n".join(texts)
     pattern = re.compile(rf"\b({_REFERENCE_WORDS[kind]})\s*{label}\b", re.IGNORECASE)
-    return sum(
-        1
-        for m in pattern.finditer(text)
-        if not CAPTION.match(
-            text[text.rfind("\n", 0, m.start()) + 1 : m.end() + REFERENCE_LOOKAHEAD].strip()
-        )
-    )
+    references = 0
+    for m in pattern.finditer(text):
+        line_start = text.rfind("\n", 0, m.start()) + 1
+        previous = text[text.rfind("\n", 0, max(line_start - 1, 0)) + 1 : line_start]
+        line = text[line_start : m.end() + REFERENCE_LOOKAHEAD].strip()
+        references += find_caption(line, previous) is None
+    return references
 
 
 def _consecutive(found: Sequence[_Found], kind: CaptionKind) -> bool:
